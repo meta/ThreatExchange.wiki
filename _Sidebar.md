@@ -1,3 +1,7 @@
+# Actual LInks
+[DynamoDB Design](DynamoDB-Design)
+
+# Prospective Links
 ## Getting Started
 * Introduction
 * Use Cases
