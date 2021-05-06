@@ -22,7 +22,7 @@ ThreatExchange.wiki$ docker build -t threatexchange.wiki:latest .
 ## Starting the editor
 
 ```
-ThreatExchange.wiki$ docker run -p 9999:80 threatexchange.wiki:latest
+ThreatExchange.wiki$ docker run -p 9999:80 -v`pwd`:/var/wiki threatexchange.wiki:latest****
 ```
 
 Then, navigate to [http://localhost:9999](http://localhost:9999).
