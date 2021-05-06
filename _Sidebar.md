@@ -1,6 +1,6 @@
 # Actual Links
-[DynamoDB Design](DynamoDB-Design)
-[How to edit this Wiki](README)
+* [DynamoDB Design](DynamoDB-Design)
+* [How to edit this Wiki](README)
 
 # Prospective Links
 ## Getting Started
