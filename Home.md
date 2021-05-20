@@ -34,7 +34,7 @@ HMA can pull in data from Facebook's ThreatExchange API (if you are a member) an
 
 ### Reference
 * [Content Submissions API]
-* [DynamoDB Schema Design]
+* [DynamoDB Schema Design](DynamoDB-Design)
 * [Action Rule Evaluation]
 * [Webhooks]
 * [PDQ Hashing]
