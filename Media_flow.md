@@ -1,8 +1,8 @@
-## What does HMA do with your media?
+# How does your media flow through HMA?
 
 Let's first show you the boundaries that HMA works within. Within your AWS account, you have many resources like S3 buckets, EC2 instances, lambda functions of your own. You spin up an instance of HMA inside this account. 
 
-Image here
+![Graphic showing HMA running within your cloud account](https://raw.githubusercontent.com/facebook/ThreatExchange/master/hasher-matcher-actioner/docs/images/HMA-Boundaries-Overview.png)
 
 ### Submitting content to HMA for flagging
 
@@ -12,5 +12,9 @@ Once it is up and running, you get an API you can submit your content to. HMA ke
 
 There are two ways for your systems to receive flagged content from HMA.
 
-a. You can configure a webhook
-b. You can call an API
+1. You can configure a webhook 
+2. You can call an API
+
+We recommend the webhook. The webhook reduces latency. It is called as soon as the match is detected. While the API can only be polled. Excessive polling can be expensive because it hits the API resources frequently.
+
+The webhook is an HTTP API call to a configurable URL within your systems. The payload contains information about the flagged content.
