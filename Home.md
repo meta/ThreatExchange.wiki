@@ -23,7 +23,7 @@ HMA can pull in data from Facebook's ThreatExchange API (if you are a member) an
 * [Manually submitting photos to HMA]
 * [Programatically submitting photos to HMA]
 * [How do I setup a webhook to be called when my content matches a dataset?]
-* [Disabling writebacks: How to not report matches to ThreatExchange](/Tutorial---Disabling-writebacks:-How-to-not-report-matches-to-ThreatExchange)
+* [Disabling writebacks: How to not report matches to ThreatExchange](Tutorial---Disabling-writebacks:-How-to-not-report-matches-to-ThreatExchange)
 * [Reporting matches as False Positive or True Positive to ThreatExchange]
 * [Calling a separate API when a True Positive match repeats]
 * [STOP or PAUSE the system]
