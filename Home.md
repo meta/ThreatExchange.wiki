@@ -8,8 +8,8 @@ HMA can pull in data from Facebook's ThreatExchange API (if you are a member) an
 [Overview](Overview) | [Installation](Installation)
 
 ### Concepts
-* [What does HMA do with your media?]
-* [How does your media flow through the HMA?](Media_flow)?
+* [What does HMA do with your media?](What-does-HMA-do-with-your-media%3F)
+* [How does your media flow through the HMA?](Media_flow)
 
 ### Pages
 [Matches] | [Upload]
