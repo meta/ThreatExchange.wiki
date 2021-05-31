@@ -1,5 +1,3 @@
-# What does HMA do with your media?
-
 Let's take the example of a photo. It is the simplest to explain. Once submitted, a photo goes through three phases in the HMA system.
 
 This is shown graphically below.
