@@ -18,7 +18,7 @@ HMA can pull in data from Facebook's ThreatExchange API (if you are a member) an
 [ThreatExchange] | [Action] | [Action Rules]
 
 ### Tutorials
-* [Granting access to more users]
+* [Granting access to more users](Granting-access-to-more-users)
 * [Fetching data from ThreatExchange Privacy Groups]
 * [Manually submitting photos to HMA]
 * [Programatically submitting photos to HMA]
