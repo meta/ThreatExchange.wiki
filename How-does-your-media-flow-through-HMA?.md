@@ -1,5 +1,3 @@
-# How does your media flow through HMA?
-
 Let's first show you the boundaries that HMA works within. Within your AWS account, you have many resources like S3 buckets, EC2 instances, lambda functions of your own. You spin up an instance of HMA inside this account. 
 
 ![Graphic showing HMA running within your cloud account](https://raw.githubusercontent.com/facebook/ThreatExchange/master/hasher-matcher-actioner/docs/images/HMA-Boundaries-Overview.png)
