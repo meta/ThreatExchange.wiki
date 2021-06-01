@@ -16,7 +16,7 @@
 * [Fetching data from ThreatExchange Privacy Groups]
 * [Manually submitting photos to HMA](Tutorial-Manually-Submitting-Photos-to-HMA)
 * [Programmatically submitting photos to HMA](Tutorial-Programmatically-Submitting-Photos-to-HMA)
-* [How do I setup a webhook to be called when my content matches a dataset?](How-to-Notify-My-System-when-My-Content-Matches-a-Dataset)
+* [How do I setup a webhook to be called when my content matches a dataset?](Tutorial-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset)
 * [Disabling writebacks: How to not report matches to ThreatExchange](How-to-disable-writebacks-to-ThreatExchange)
 * [Reporting matches as False Positive or True Positive to ThreatExchange]
 * [Calling a separate API when a True Positive match repeats]
