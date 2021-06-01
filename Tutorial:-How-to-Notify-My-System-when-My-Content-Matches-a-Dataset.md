@@ -1,9 +1,9 @@
-HMA is all about matching content but how can you learn when a match has occurred? Rather than constantly checking the Matches Page [ADD LINK], we can notify your system directly. HMA uses [Webhooks](https://sendgrid.com/blog/whats-webhook/) as its notification framework.
+HMA is all about matching content but how can you learn when a match has occurred? Rather than constantly checking the [Matches Page](The-Matches-Page), we can notify your system directly. HMA uses [Webhooks](https://sendgrid.com/blog/whats-webhook/) as its notification framework.
 
 Webhooks are configurable [HTTP requests](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) sent to your system that contain a JSON object describing the match for your system to process. HMA allows you to configure when webhooks are sent, what url address they are sent to, and with what parameters. In this tutorial, we'll show you how to set up a basic webhook to notify your system of a match.
 
 ## Step 1 - Set up an endpoint to consume the Webhooks
-Let's say we've set up HMA to match content in a ThreatExchange "Cats" collaboration. Every time we upload a photo to HMA it is compared to the other hashes in the collaboration to determine whether or not it is a cat (If you haven't set this up you'll want to first follow the tutorials for Manually [LINK] or Programmatically [LINK] submitting images). If a match is found, we want to notify our system so that one of our reviewers can confirm that it is, in fact, a cat.
+Let's say we've set up HMA to match content in a ThreatExchange "Cats" collaboration. Every time we upload a photo to HMA it is compared to the other hashes in the collaboration to determine whether or not it is a cat (If you haven't set this up you'll want to first follow the tutorials for [Manually](Tutorial-Manually-Submitting-Photos-to-HMA) or Programmatically [LINK] submitting images). If a match is found, we want to notify our system so that one of our reviewers can confirm that it is, in fact, a cat.
 
 First, we need to set up a client-side endpoint on our infrastructure to receive the webhooks from HMA so that when a match occurs we can be notified. If you aren't sure how to do this, [here's a tutorial on consuming webhooks using python](https://blog.bearer.sh/consume-webhooks-with-python/). For the payload response see the Webhooks Reference page [LINK].
 
