@@ -12,7 +12,7 @@ HMA can pull in data from Facebook's ThreatExchange API (if you are a member) an
 * [How does your media flow through the HMA?](How-does-your-media-flow-through-HMA%3F)
 
 ### Pages
-[Matches](https://github.com/facebook/ThreatExchange/wiki/The-Matches-Page) | [Upload] | [Content Details](Content-Details)
+[Matches](The-Matches-Page) | [Upload] | [Content Details](Content-Details)
 
 ### Settings Pages
 [ThreatExchange] | [Action] | [Action Rules]
@@ -22,7 +22,7 @@ HMA can pull in data from Facebook's ThreatExchange API (if you are a member) an
 * [Fetching data from ThreatExchange Privacy Groups]
 * [Manually submitting photos to HMA](Tutorial-Manually-Submitting-Photos-to-HMA)
 * [Programmatically submitting photos to HMA](Tutorial-Programmatically-Submitting-Photos-to-HMA)
-* [How do I setup a webhook to be called when my content matches a dataset?](https://github.com/facebook/ThreatExchange/wiki/How-to-Notify-My-System-when-My-Content-Matches-a-Dataset)
+* [How do I setup a webhook to be called when my content matches a dataset?](How-to-Notify-My-System-when-My-Content-Matches-a-Dataset)
 * [Disabling writebacks: How to not report matches to ThreatExchange](How-to-disable-writebacks-to-ThreatExchange)
 * [Reporting matches as False Positive or True Positive to ThreatExchange]
 * [Calling a separate API when a True Positive match repeats]
