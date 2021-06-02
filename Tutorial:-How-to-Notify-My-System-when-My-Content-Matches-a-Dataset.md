@@ -14,7 +14,7 @@ If you'd like to skip this step for now, you can create a test webhook at [webho
 ## Step 2 - Create an Action to send a webhook
 Now that we have our client endpoint set up, we want to configure HMA to notify the client of a match. To do this, we navigate to HMA and click on "Settings" in the bottom left and then navigate to the "Actions" tab. Press the "+" to create a new Action and give it a unique name. Ensure that the Actioner Type is set to "WebhookActioner". In the URL field, add the endpoint URL from Step 1 that will consume the webhook. Select the HTTP type your endpoint is expecting (usually `POST`). You can additionally specify any headers to be included in the webhook payload. These headers can be used for authentication or additional client-side logic. Press the save checkmark when done.
 
-[IMAGE OF ACTIONS PAGE]
+![](https://github.com/facebook/ThreatExchange/blob/master/hasher-matcher-actioner/docs/images/Create%20Action.png)
 
 ## Step 3 - Create ActionRule to trigger your Action when a match occurs
 Having created an Action to notify our endpoint, we now need to specify when that Action should be called. ActionRules are how we define the logic for when to call an Action after a match. Navigate to the "Action Rules" tab of the "Settings" page and press the "+" button to create an ActionRule.
@@ -23,9 +23,9 @@ Give the rule a unique name and, under the "Labeled As" column, add a label spec
 
 Finally, set the "Action" column to the action we created in step 2 and press the save checkmark when done.
 
-[IMAGE OF ACTION RULES PAGE]
+![](https://github.com/facebook/ThreatExchange/blob/master/hasher-matcher-actioner/docs/images/Create%20ActionRule.png)
 
 ## Step 4 - Confirm Your Webhook is called
 Now that we configured HMA to send a webhook on a match, we want to confirm it is being called correctly. [Send some images through the system and watch them match](Tutorial-Manually-Submitting-Photos-to-HMA). You should then see a webhook sent to your client. You should also see "MyCatAction" appear in Action History section of the [content details page](Content-Details). Note, depending on how many images you upload there may be a delay in the webhook being triggered of up to 15 minutes. Uploading more images can make HMA run faster.
 
-[Image of Content Details page With Action History Section Highlighted]
+![](https://github.com/facebook/ThreatExchange/blob/master/hasher-matcher-actioner/docs/images/Content%20Details%20Page%20with%20ActionHistory.png)
