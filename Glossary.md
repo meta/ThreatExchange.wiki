@@ -8,8 +8,8 @@ _**Platform**_ : An social network with a community of users who can upload Cont
 - _**Hasher**_ : The component of HMA that takes converts Content in to Signals. Currently, the hasher can only accept a single ContentType (Photos) and can only produce a single SignalType (PDQ Hash)
 - _**Matcher**_ : The component of HMA that determines which Datasets a Signal is present in and creates a Match connecting a piece of content to a Dataset. For example, HMA might have two Datasets, one for cats and one for dogs. When content is passed to the Hasher, a new Signal is produced. That Signal might be present in none, one, or both of those Datasets creating zero, one, or two Matches.
 - _**Actioner**_ : The component of HMA that notifies an external system when a Match is created. This is primarily used to communicate with the Platform that deployed HMA. Note that there is a different component, Writebacker, that is used to notify Sources of Matches and other events
-- _**Fetcher**_ : The component of HMA that reads from Sources to build Datasets and keep them in sync.
-- _**Writebacker**_ : The component of HMA that sends information such as Opinions, Match counts, and new Signals back to the Sources.
+- _**Fetcher**_ : The component of HMA that reads Signals and Opinions from Sources to build Datasets and keep them in sync.
+- _**Writebacker**_ : The component of HMA that sends information such as Opinions, Matches, and new Signals back to the Sources.
 
 ## Core Terms for each Component
 ### Hasher
@@ -26,27 +26,24 @@ _**Platform**_ : An social network with a community of users who can upload Cont
    - _**Match**_ : The output of a MatchingAlgorithm. If a Match is created because a Signal was present in a Dataset, it _usually_ implies that the Content from which the Signal was derived fits the purpose of the Dataset. In our example above, it would imply the Content is _probably_ a picture of a cat. 
 
 ### Actioner
-   - _**Action**_ : A method for notifying a system outside of HMA that a Match, usually the Platform, has occurred. For example, after a piece of Content matched the cat Dataset, the Platform should be notified so that it can review the piece of content and, if it is truly a cat, remove it for violating the Platform's Community Standards. HMA currently supports only 
-a
-
-
-al - Webhook
-   - ActionRule
+   - _**Action**_ : A method for notifying a system outside of HMA that a Match, usually the Platform, has occurred. For example, after a piece of Content matched the cat Dataset, the Platform should be notified so that it can review the piece of content and, if it is truly a cat, remove it for violating the Platform's Community Standards. HMA currently supports only a single notification framework, Webhooks. Read more about configuring Actions in HMA [here](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset).
+   - _**Webhook**_ : A configurable [HTTP request](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) sent to a Platform's system that contains a JSON object describing the Match for the Platform to process. HMA allows you to configure when Webhooks are sent, what URL address they are sent to, and with what parameters. Read more about Webhooks as a concept [here](https://sendgrid.com/blog/whats-webhook/). Read more about configuring Webhook Actions in HMA [here](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset).
+   - _**ActionRule**_ : A configurable algorithm which takes a Match and determine what Actions, if any, should be performed as a result. Read more about ActionRules in HMA [here](Action-Rule-Evaluation).
 
 ### Fetcher
-   - Source
+   - _**Source**_ : An externally hosted API that can provide Datasets. Through the Fetcher, HMA can load Datasets through that API and keep its Datasets up to date. Some sources also host Opinions and Matches as well. Sources have mechanisms for Contributing Signals or for providing Opinions on Signals. The Writebacker handles sharing Signals, Opinions, and Matches with Sources. HMA currently supports two Sources: ThreatExchange and LocalDatasets through the HMA API.
+   - _**ThreatExchange**_: A Source API hosted by Facebook for sharing Datasets and collaborating amongst Platforms. Read more and learn how to get access the ThreatExchange [here](https://developers.facebook.com/docs/threat-exchange/getting-started)
+   - _**PrivacyGroup (aka Collaboration)**_ : The ThreatExchange-specific term for a Dataset. PrivacyGroups also contain the concept of privacy which controls who has access to the Dataset. This enables you to contribute Signals and Opinions with specific Platforms rather than all Platforms on ThreatExchange. Read more [here](https://developers.facebook.com/docs/threat-exchange/reference/apis/threat-privacy-group/)
+   - _**Application**_ : The ThreatExchange-specific term for a Platform. This is used to specify the privacy of Signals shared via ThreatExchange
+   - _**LocalDatasets**_ : 
 
 ### Writebacker
-   - Opinion
-   - TruePositive
-   - FalsePositive
-   - Contribute
+   - _**Opinion**_ : A subjective decision made by a Platform about Match. Currently, HMA supports two Opinions: TruePositive or FalsePositive
+   - **_TruePositive_** : A TruePositive Opinion indicates that the Platform believes that the Signal rightfully belongs to the Dataset it has matched to. In our cat example, after a Match has occurred, if the Platform reviews the Match and the Content and agrees the Content is a Photo of a cat, they should add the TruePositive Opinion to the Match.
+   - **_FalsePositive_** : A FalsePositive Opinion indicates that the Platform believes that the Signal should not be in the Dataset it has matched to. In our cat example, after a Match has occurred, if the Platform reviews the Match and the Content and believes the Content is not a Photo of a cat, they should add the FalsePositive Opinion to the Match.
+   - _**Contribute**_ : Contributing is when a Platform elects to share its Signals, Opinions, or Matches with another Platform. Contributing allows Platforms to collaborate to solve common problems across the internet. HMA makes contributing as easy as flipping a switch. [Look here to see how](https://github.com/facebook/ThreatExchange/wiki/How-to-disable-writebacks-to-ThreatExchange)
 
-## Sources and Source Specific Concepts
-### ThreatExchange
-   - PrivacyGroup (aka Collaboration)
-   - Application
 
 ## Other Terminology used in Content Moderation
-- Community Standards
-- Violation Type
+- _**Community Standards**_: A Platform's rules for what Content can be on its site. Content that breaks the rules may be actioned (ex: deleted), potentially leading to even the user being actioned (ban).
+- _**ViolationType**_ : A reasoning for a decision made on a pieces of Content that maps to a Partner's Community Standards.
