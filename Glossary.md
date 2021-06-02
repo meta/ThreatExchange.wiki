@@ -35,7 +35,7 @@ _**Platform**_ : An social network with a community of users who can upload Cont
    - _**ThreatExchange**_: A Source API hosted by Facebook for sharing Datasets and collaborating amongst Platforms. Read more and learn how to get access the ThreatExchange [here](https://developers.facebook.com/docs/threat-exchange/getting-started)
    - _**PrivacyGroup (aka Collaboration)**_ : The ThreatExchange-specific term for a Dataset. PrivacyGroups also contain the concept of privacy which controls who has access to the Dataset. This enables you to contribute Signals and Opinions with specific Platforms rather than all Platforms on ThreatExchange. Read more [here](https://developers.facebook.com/docs/threat-exchange/reference/apis/threat-privacy-group/)
    - _**Application**_ : The ThreatExchange-specific term for a Platform. This is used to specify the privacy of Signals shared via ThreatExchange
-   - _**LocalDatasets**_ : 
+   - _**LocalDatasets**_ : HMA can be used as a standalone integrity product without access to ThreatExchange or any other Source. To use HMA without other Sources you will need to provide your own Datasets. See how here [ADD LINK]
 
 ### Writebacker
    - _**Opinion**_ : A subjective decision made by a Platform about Match. Currently, HMA supports two Opinions: TruePositive or FalsePositive
