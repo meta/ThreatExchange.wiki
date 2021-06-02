@@ -21,19 +21,22 @@ _**Platform**_ : An social network with a community of users who can upload Cont
    - _**Hash**_ : The output of a HashingAlgorithm and a subset of Signals 
 
 ### Matcher
-   - _**Dataset**_ : A Collection of Signals who's content is purportedly are all related. For example, HMA may contain a cat Dataset of PDQ Hashes of cat Photos.
+   - _**Dataset**_ : A collection of Signals who's content is purportedly are all related. For example, HMA may contain a cat Dataset of PDQ Hashes of cat Photos.
    - _**MatchingAlgorithm**_ : An algorithm that can take a Signal and a Dataset and determine if the Signal is present in the Dataset.
    - _**Match**_ : The output of a MatchingAlgorithm. If a Match is created because a Signal was present in a Dataset, it _usually_ implies that the Content from which the Signal was derived fits the purpose of the Dataset. In our example above, it would imply the Content is _probably_ a picture of a cat. 
 
 ### Actioner
-   - Action
+   - _**Action**_ : A method for notifying a system outside of HMA that a Match, usually the Platform, has occurred. For example, after a piece of Content matched the cat Dataset, the Platform should be notified so that it can review the piece of content and, if it is truly a cat, remove it for violating the Platform's Community Standards. HMA currently supports only 
+a
+
+
+al - Webhook
    - ActionRule
 
 ### Fetcher
    - Source
 
 ### Writebacker
-   - Webhook
    - Opinion
    - TruePositive
    - FalsePositive
