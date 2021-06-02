@@ -5,9 +5,9 @@ ThreatExchange tab is used to configure datasets, currently all datasets comes f
 * Id —— comes from the privacy group in ThreatExchange, currently non-editable.
 * HashCount —— shows how many hashing data each privacy group contains in S3 bucket.
 * MatchCount —— shows how many matching records found based on this dataset
-* Fetcher active —— this toggle switch is used to control fetching hashing data from the ThreatExchange's privacy group. If the dataset is in use, toggle can be switched on and off. If not, the toggle will be disabled. For more information, please refer to https://github.com/facebook/ThreatExchange/wiki/Fetching-data-from-ThreatExchange
+* Fetcher active —— this toggle switch is used to control fetching hashing data from the ThreatExchange's privacy group. If the dataset is in use, toggle can be switched on and off. If not, the toggle will be disabled. For more information, please refer to [this page](Fetching-data-from-ThreatExchange)
 * Matcher active —— this toggle switch is used to control matching process using the dataset. If the dataset is in use, toggle can be switched on and off. If not, the toggle will be disabled. 
-* write back —— if the dataset is in use, toggle can be switched on and off. If not, the toggle will be disabled. For more Information, please refer to https://github.com/facebook/ThreatExchange/wiki/How-to-disable-writebacks-to-ThreatExchange
+* write back —— if the dataset is in use, toggle can be switched on and off. If not, the toggle will be disabled. For more Information, please refer to [this page](How-to-disable-writebacks-to-ThreatExchange)
 * save button —— if fetcher active or write back is changed, save button shows
 * delete button —— if the privacy group is not currently in use, delete button shows
 
