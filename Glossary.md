@@ -1,6 +1,7 @@
 # Terms and concepts used in HMA
 
 _**Hasher-Matcher-Actioner**_ (aka HMA) : An open-source integrity tool which a Platform can deploy to address Content Moderation problems
+
 _**Platform**_ : An social network with a community of users who can upload Content
 
 ## HMA Components
@@ -13,13 +14,16 @@ _**Platform**_ : An social network with a community of users who can upload Cont
 ## Core Terms for each Component
 - Hasher
    - _**Content**_ : An item generate by a user of the Platform, which should be checked against the Community Standards of the Platform. Content might itself be composed of multiple pieces of content (a photo with a caption, a video that has a thumbnail, etc.)
-   - ContentType
-   - Hash
-   - Signal
-   - SignalType
+   - _**ContentType**_ : A category of Content which has a specific set of SignalTypes that can be generated from it (by the Hasher) and  compared against (by the Matcher). For example, Photo is a ContentType which can generate various SignalTypes such as PDQ, PDQ+OCR, or Photo MD5. Currently, "Photo" is the only ContentType supported by HMA though there are plans to support Video, Text, and URLs in the future
+   - _**Signal**_ : An input to a MatchingAlgorithm that can be used to identify Content
+   - _**SignalType**_ : A category of Signals that are derived from Content in the same way and can be compared against other Signals of the same SignalType via a MatchingAlgorithm
+   - _**HashingAlgorithm**_ : An algorithm that can take a Photo or Video Content and create a Signal from it. Read more [here](https://en.wikipedia.org/wiki/Perceptual_hashing)
+   - _**Hash**_ : The output of a HashingAlgorithm and a subset of Signals 
+
 - Matcher
-   - Dataset
+   - _**Dataset**_
    - Match
+   - _**MatchingAlgorithm**_ : An algorithm that can take a Signal and a Dataset and determine if the Signal is present in the Dataset, creating a Match
    - ClassificationLabel
 - Actioner
    - Action
