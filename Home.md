@@ -15,7 +15,7 @@ HMA can pull in data from Facebook's ThreatExchange API (if you are a member) an
 [Matches](The-Matches-Page) | [Upload] | [Content Details](Content-Details)
 
 ### Settings Pages
-[ThreatExchange] | [Action] | [Action Rules]
+[ThreatExchange](ThreatExchange-Setting-Page) | [Action] | [Action Rules]
 
 ### Tutorials
 * [Granting access to more users](Granting-access-to-more-users)
