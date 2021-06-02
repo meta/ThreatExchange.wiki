@@ -12,7 +12,7 @@ _**Platform**_ : An social network with a community of users who can upload Cont
 - _**Writebacker**_ : The component of HMA that sends information such as Opinions, Match counts, and new Signals back to the Sources.
 
 ## Core Terms for each Component
-- Hasher
+### Hasher
    - _**Content**_ : An item generate by a user of the Platform, which should be checked against the Community Standards of the Platform. Content might itself be composed of multiple pieces of content (a photo with a caption, a video that has a thumbnail, etc.)
    - _**ContentType**_ : A category of Content which has a specific set of SignalTypes that can be generated from it (by the Hasher) and  compared against (by the Matcher). For example, Photo is a ContentType which can generate various SignalTypes such as PDQ, PDQ+OCR, or Photo MD5. Currently, "Photo" is the only ContentType supported by HMA though there are plans to support Video, Text, and URLs in the future
    - _**Signal**_ : An input to a MatchingAlgorithm that can be used to identify Content
@@ -20,16 +20,19 @@ _**Platform**_ : An social network with a community of users who can upload Cont
    - _**HashingAlgorithm**_ : An algorithm that can take a Photo or Video Content and create a Signal from it. Read more [here](https://en.wikipedia.org/wiki/Perceptual_hashing)
    - _**Hash**_ : The output of a HashingAlgorithm and a subset of Signals 
 
-- Matcher
+### Matcher
    - _**Dataset**_ : A Collection of Signals who's content is purportedly are all related. For example, HMA may contain a cat Dataset of PDQ Hashes of cat Photos.
    - _**MatchingAlgorithm**_ : An algorithm that can take a Signal and a Dataset and determine if the Signal is present in the Dataset.
    - _**Match**_ : The output of a MatchingAlgorithm. If a Match is created because a Signal was present in a Dataset, it _usually_ implies that the Content from which the Signal was derived fits the purpose of the Dataset. In our example above, it would imply the Content is _probably_ a picture of a cat. 
-- Actioner
+
+### Actioner
    - Action
    - ActionRule
-- Fetcher
+
+### Fetcher
    - Source
-- Writebacker
+
+### Writebacker
    - Webhook
    - Opinion
    - TruePositive
@@ -37,7 +40,7 @@ _**Platform**_ : An social network with a community of users who can upload Cont
    - Contribute
 
 ## Sources and Source Specific Concepts
-- ThreatExchange
+### ThreatExchange
    - PrivacyGroup (aka Collaboration)
    - Application
 
