@@ -21,10 +21,9 @@ _**Platform**_ : An social network with a community of users who can upload Cont
    - _**Hash**_ : The output of a HashingAlgorithm and a subset of Signals 
 
 - Matcher
-   - _**Dataset**_
-   - Match
-   - _**MatchingAlgorithm**_ : An algorithm that can take a Signal and a Dataset and determine if the Signal is present in the Dataset, creating a Match
-   - ClassificationLabel
+   - _**Dataset**_ : A Collection of Signals who's content is purportedly are all related. For example, HMA may contain a cat Dataset of PDQ Hashes of cat Photos.
+   - _**MatchingAlgorithm**_ : An algorithm that can take a Signal and a Dataset and determine if the Signal is present in the Dataset.
+   - _**Match**_ : The output of a MatchingAlgorithm. If a Match is created because a Signal was present in a Dataset, it _usually_ implies that the Content from which the Signal was derived fits the purpose of the Dataset. In our example above, it would imply the Content is _probably_ a picture of a cat. 
 - Actioner
    - Action
    - ActionRule
