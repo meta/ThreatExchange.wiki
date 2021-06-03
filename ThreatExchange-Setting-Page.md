@@ -22,4 +22,4 @@ ThreatExchange tab is used to configure datasets, currently all datasets comes f
 # Test Photos
 * Instructions on how to download images from copydays and use them to match.
 * Click create button to create the testing config from copydays.
-https://github.com/facebook/ThreatExchange/blob/901a487ae42bbe59dad18be4d091481a771dbc2c/hasher-matcher-actioner/docs/images/testphotos.png
+![](https://github.com/facebook/ThreatExchange/blob/901a487ae42bbe59dad18be4d091481a771dbc2c/hasher-matcher-actioner/docs/images/testphotos.png)
