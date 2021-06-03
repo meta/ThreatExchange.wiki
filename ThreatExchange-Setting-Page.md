@@ -10,7 +10,7 @@ ThreatExchange tab is used to configure datasets, currently all datasets comes f
 * write back : if the dataset is in use, toggle can be switched on and off. If not, the toggle will be disabled. For more Information, please refer to [this page](How-to-disable-writebacks-to-ThreatExchange).
 * save button : if fetcher active or write back is changed, save button shows.
 * delete button : if the privacy group is not currently in use, delete button shows.
-
+![](https://github.com/facebook/ThreatExchange/blob/901a487ae42bbe59dad18be4d091481a771dbc2c/hasher-matcher-actioner/docs/images/Dataset.png)
 # Sync Button
  when click "Sync" button, it will sync datasets between ThreatExchange and DynamoDB.
 * If a privacy group is in ThreatExchange but not in DynamoDB, add that privacy group to DynamoDB as a dataset.
@@ -22,3 +22,4 @@ ThreatExchange tab is used to configure datasets, currently all datasets comes f
 # Test Photos
 * Instructions on how to download images from copydays and use them to match.
 * Click create button to create the testing config from copydays.
+https://github.com/facebook/ThreatExchange/blob/901a487ae42bbe59dad18be4d091481a771dbc2c/hasher-matcher-actioner/docs/images/testphotos.png
