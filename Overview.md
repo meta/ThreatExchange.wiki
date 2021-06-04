@@ -19,8 +19,8 @@ You can configure HMA to call a webhook in your system if a match is found. You 
 
 ## Register your opinion when you do a human review
 
-If you spend some time doing human review on content that has been flagged by HMA, you can write your opinion back to ThreatExchange. Using this feature, you can automatically take an 'action' on content that you have previously reviewed, by calling a second webhook.
+If you spend some time doing human review on content that has been flagged by HMA, you can write your opinion back to ThreatExchange. Using this feature, you can automatically take an action (call another webhook) on content that you have previously reviewed.
 
 ----
 
-The next steps for you would be to deploy the HMA system into your AWS account. It barely takes a minute!
+Take the next step: deploy the HMA system into your AWS account! It barely takes a minute!
