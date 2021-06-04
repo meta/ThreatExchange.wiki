@@ -1,2 +1,2 @@
 PDQ, a photo-hashing algorithm for general-purpose use. Hashes are 256 bits with hamming distance accompanied by a 0-100 quality metric which quantifies level of detail, e.g. for identifying blurry/featureless images. Hash-computation time is on the same order of magnitude as disk-read of image files.
-For more details see [ThreatExchange/pdq](https://github.com/facebook/ThreatExchange/tree/master/pdq)
+For more details see [ThreatExchange/pdq](facebook/ThreatExchange/tree/master/pdq#readme)
