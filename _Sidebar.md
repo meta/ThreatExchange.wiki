@@ -31,6 +31,6 @@
 * [DynamoDB Schema Design](DynamoDB-Design)
 * [Action Rule Evaluation](Action-Rule-Evaluation)
 * [Webhooks](Webhooks-Reference)
-* [PDQ Hashing]
+* [PDQ Hashing](Reference:-PDQ-Hashing)
 
 ### FAQ
