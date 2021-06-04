@@ -6,7 +6,7 @@ _**Platform**_ : An social network with a community of users who can upload Cont
 
 ## HMA Components
 - _**Hasher**_ : The component of HMA that converts Content in to Signals. Currently, the hasher can only accept a single ContentType (Photos) and can only produce a single SignalType (PDQ Hash)
-- _**Matcher**_ : The component of HMA that determines which Datasets a Signal is present in, creating a Matches connecting those Datasets to the relevant piece of Content. For example, HMA might have two Datasets, one for cats and one for dogs. When Content is passed to the Hasher, a new Signal is produced. That Signal might be present in none, one, or both of those Datasets creating zero, one, or two Matches.
+- _**Matcher**_ : The component of HMA that determines which Datasets a Signal is present in, creating Matches connecting those Datasets to the relevant piece of Content. A Signal can Match mutiple times against the same Dataset. For example, HMA might have two Datasets, one for cats and one for dogs. When Content is passed to the Hasher, a new Signal is produced. That Signal might be present in none, one, or both of those Datasets creating zero, one, two, or more Matches.
 - _**Actioner**_ : The component of HMA that notifies an external system when a Match is created. This is primarily used to communicate with the Platform that deployed HMA. Note that there is a different component, Writebacker, that is used to notify Sources of Matches and other events
 - _**Fetcher**_ : The component of HMA that reads Signals and Opinions from Sources to build Datasets and keep them in sync.
 - _**Writebacker**_ : The component of HMA that sends Opinions, Matches, and new Signals back to the Sources.
