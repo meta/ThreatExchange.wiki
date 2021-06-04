@@ -14,7 +14,7 @@ in your terraform directory.
 
 # Adding users
 
-1. Select **Users and groups** under "General Settings" in the sidebar.
+1. Select **Users and groups** under **General settings** in the sidebar.
 2. Then click on "Create User" in the main panel
 
 ![](https://github.com/facebook/ThreatExchange/blob/a9b29ae6ff3a8dca17f24942b6e014257e6cc6e1/hasher-matcher-actioner/docs/images/AWS_UI-Grant-users-cognito.png)
