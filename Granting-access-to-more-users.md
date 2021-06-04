@@ -14,10 +14,9 @@ in your terraform directory.
 
 # Adding users
 
-1. Select the user pool with the same name as the command's output. 
-2. Select "Users and Groups" under "General Settings" in the sidebar.
-3. Then click on "Create User" in the main panel
+1. Select "Users and Groups" under "General Settings" in the sidebar.
+2. Then click on "Create User" in the main panel
 
 ![](https://github.com/facebook/ThreatExchange/blob/a9b29ae6ff3a8dca17f24942b6e014257e6cc6e1/hasher-matcher-actioner/docs/images/AWS_UI-Grant-users-cognito.png)
 
-4. You should be able to follow the instructions on the console now
+3. You should be able to follow the instructions on the console now
