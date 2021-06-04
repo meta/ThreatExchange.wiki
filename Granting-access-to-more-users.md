@@ -4,7 +4,7 @@ Once you have setup the HMA instance inside your organization's AWS account, you
 
 Once you are logged in to the AWS console, open the following link: https://console.aws.amazon.com/cognito/users/
 
-This takes you to the user-pool management page. Once here, identify your HMA User pool. You can get this name by running 
+This takes you to the user-pool management page. Once here, select your HMA User pool. You can get this name by running 
 
 ```shell
 $ terraform output cognito_user_pool_name
