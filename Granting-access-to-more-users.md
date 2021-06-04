@@ -7,7 +7,7 @@ Once you are logged in to the AWS console, open the following link: https://cons
 This takes you to the user-pool management page. Once here, select your HMA User pool. You can get this name by running 
 
 ```shell
-$ terraform output cognito_user_pool_name
+terraform output cognito_user_pool_name
 ``` 
 
 in your terraform directory.
