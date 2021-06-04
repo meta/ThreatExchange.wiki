@@ -1,4 +1,4 @@
-The Actions tab of the Settings page is used to configure Actions [ADD LINK]. Actions notify external systems of Matches in HMA. Currently, the only supported notification method is a Webhook Action.
+The Actions tab of the Settings page is used to configure [Actions](Glossary#actioner). Actions notify external systems of Matches in HMA. Currently, the only supported notification method is a Webhook Action.
 # Create an action
 * Click "+" button to create a new Action, fill out all required fields, click "√" to save or click "X" to cancel. For more information, please refer to [this page](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset) 
 ![](https://github.com/facebook/ThreatExchange/blob/320778a6223ff1976e9a1d24ca0e7ccdce3a2a40/hasher-matcher-actioner/docs/images/Create%20Action.png)
