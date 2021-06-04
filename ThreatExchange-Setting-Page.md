@@ -1,4 +1,4 @@
-ThreatExchange tab is used to configure datasets, currently all datasets comes from ThreatExchange privacy groups. 
+The ThreatExchange tab of the Settings page is used to configure Datasets, currently all Datasets comes from ThreatExchange PrivacyGroups. 
 # Dataset Details
 * Dataset Name : comes from the privacy group in ThreatExchange, currently non-editable. If the privacy group is currently in use, the background color is blue. If not, it's gray .
 * Information : shows the description of each dataset.
