@@ -1,11 +1,11 @@
 The ThreatExchange tab of the Settings page is used to configure Datasets, currently all Datasets comes from ThreatExchange PrivacyGroups. 
 # Dataset Details
-* Dataset Name : comes from the privacy group in ThreatExchange, currently non-editable. If the privacy group is currently in use, the background color is blue. If not, it's gray .
+* Dataset Name : Read from the PrivacyGroup in ThreatExchange, currently non-editable. If the PrivacyGroup is currently in use, the background color is blue. If not, it's gray.
 * Information : shows the description of each dataset.
-* Id : comes from the privacy group in ThreatExchange, currently non-editable.
-* HashCount : shows how many hashing data each privacy group contains in S3 bucket.
-* MatchCount : shows how many matching records found based on this dataset.
-* Fetcher active : this toggle switch is used to control fetching hashing data from the ThreatExchange's privacy group. If the dataset is in use, toggle can be switched on and off. If not, the toggle will be disabled. For more information, please refer to [this page](Fetching-data-from-ThreatExchange).
+* ID : Read from the PrivacyGroup in ThreatExchange, currently non-editable.
+* HashCount : how many Signals are in the Dataset contains in S3 bucket.
+* MatchCount : How many Matches have occurred against this Dataset.
+* Fetcher Active : this toggle is used to control Fetching Hashes from the ThreatExchange's privacy group. If the dataset is in use, toggle can be switched on and off. If not, the toggle will be disabled. For more information, please refer to [this page](Fetching-data-from-ThreatExchange).
 * Matcher active : this toggle switch is used to control matching process using the dataset. If the dataset is in use, toggle can be switched on and off. If not, the toggle will be disabled. 
 * write back : if the dataset is in use, toggle can be switched on and off. If not, the toggle will be disabled. For more Information, please refer to [this page](How-to-disable-writebacks-to-ThreatExchange).
 * save button : if fetcher active or write back is changed, save button shows.
