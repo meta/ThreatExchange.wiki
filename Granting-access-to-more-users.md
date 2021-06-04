@@ -1,4 +1,4 @@
-Once you have setup the HMA instance inside your organization's AWS account, you almost certainly want to grant access to the UI so they can take it out for a spin.
+Once you have setup the HMA instance inside your organization's AWS account, you'll almost certainly want to grant access to the UI so they can take it out for a spin.
 
 # Opening the AWS Console
 
