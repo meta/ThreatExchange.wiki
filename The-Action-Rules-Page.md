@@ -1,4 +1,4 @@
-Action Rules tab is used to configure [ActionRules](Glossary#actioner). ActionRules determine what [Actions](Glossary#actioner), if any, should be performed as a result of a [Match](Glossary#matcher).
+ActionRules tab is used to configure [ActionRules](Glossary#actioner). ActionRules determine what [Actions](Glossary#actioner), if any, should be performed as a result of a [Match](Glossary#matcher).
 # Create an ActionRule
 * Click "+" button to create a new ActionRule, fill out all required fields, select an Action which the ActionRule should trigger on a Match, and click "√" to save or click "X" to cancel.
     * Name has to be unique
