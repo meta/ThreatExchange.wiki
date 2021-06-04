@@ -5,7 +5,7 @@ _**Hasher-Matcher-Actioner**_ (aka HMA) : An open-source integrity tool which a 
 _**Platform**_ : An social network with a community of users who can upload Content
 
 ## HMA Components
-- _**Hasher**_ : The component of HMA that converts Content in to Signals. Currently, the hasher can only accept a single ContentType (Photos) and can only produce a single SignalType (PDQ Hash)
+- _**Hasher**_ : The component of HMA that converts Content in to Signals. Currently, the hasher can only accept a single ContentType (Images) and can only produce a single SignalType (PDQ Hash)
 - _**Matcher**_ : The component of HMA that determines which Datasets a Signal is present in, creating Matches connecting those Datasets to the relevant piece of Content. A Signal can Match mutiple times against the same Dataset. For example, HMA might have two Datasets, one for cats and one for dogs. When Content is passed to the Hasher, a new Signal is produced. That Signal might be present in none, one, or both of those Datasets creating zero, one, two, or more Matches.
 - _**Actioner**_ : The component of HMA that notifies an external system when a Match is created. This is primarily used to communicate with the Platform that deployed HMA. Note that there is a different component, Writebacker, that is used to notify Sources of Matches and other events
 - _**Fetcher**_ : The component of HMA that reads Signals and Opinions from Sources to build Datasets and keep them in sync.
@@ -13,15 +13,15 @@ _**Platform**_ : An social network with a community of users who can upload Cont
 
 ## Core Terms for each Component
 ### Hasher
-   - _**Content**_ : An item generate by a user of the Platform, which should be checked against the Community Standards of the Platform. Content might itself be composed of multiple pieces of Content (a photo with a caption, a video that has a thumbnail, etc.)
-   - _**ContentType**_ : A category of Content which has a specific set of SignalTypes that can be generated from it (by the Hasher) and  compared against (by the Matcher). For example, Photo is a ContentType which can generate various SignalTypes such as PDQ, PDQ+OCR, or Photo MD5. Currently, "Photo" is the only ContentType supported by HMA though there are future development plans to support Video, Text, and URLs.
+   - _**Content**_ : An item generate by a user of the Platform, which should be checked against the Community Standards of the Platform. Content might itself be composed of multiple pieces of Content (a image with a caption, a video that has a thumbnail, etc.)
+   - _**ContentType**_ : A category of Content which has a specific set of SignalTypes that can be generated from it (by the Hasher) and  compared against (by the Matcher). For example, Image is a ContentType which can generate various SignalTypes such as PDQ, PDQ+OCR, or PhotoMD5. Currently, "Image" is the only ContentType supported by HMA though there are future development plans to support Video, Text, and URLs.
    - _**Signal**_ : An input to a MatchingAlgorithm that can be used to identify Content
    - _**SignalType**_ : A category of Signals that are derived from Content in the same way and can be compared against other Signals of the same SignalType via a MatchingAlgorithm
-   - _**HashingAlgorithm**_ : An algorithm that can take a Photo or Video Content and create a Signal from it. Read more [here](https://en.wikipedia.org/wiki/Perceptual_hashing)
+   - _**HashingAlgorithm**_ : An algorithm that can take a Image or Video Content and create a Signal from it. Read more [here](https://en.wikipedia.org/wiki/Perceptual_hashing)
    - _**Hash**_ : The output of a HashingAlgorithm. Hashes are a subset of Signals
 
 ### Matcher
-   - _**Dataset**_ : A collection of Signals who's Content is purportedly all related. For example, HMA may contain a cat Dataset of PDQ Hashes of cat Photos.
+   - _**Dataset**_ : A collection of Signals who's Content is purportedly all related. For example, HMA may contain a cat Dataset of PDQ Hashes of cat Images.
    - _**MatchingAlgorithm**_ : An algorithm that can take a Signal and a Dataset and determine if the Signal is present in the Dataset.
    - _**Match**_ : The output of a MatchingAlgorithm. If a Match is created because a Signal was present in a Dataset, it _usually_ implies that the Content from which the Signal was derived fits the purpose of the Dataset. In our example from the Matcher definition above, a Match would imply the Content is _probably_ a picture of a cat.
 
@@ -39,8 +39,8 @@ _**Platform**_ : An social network with a community of users who can upload Cont
 
 ### Writebacker
    - _**Opinion**_ : A subjective decision made by a Platform about Match. Currently, HMA supports two Opinions: TruePositive or FalsePositive
-   - **_TruePositive_** : A TruePositive Opinion indicates that the Platform believes that the Signal rightfully belongs to the Dataset it has matched to. In our cat example from the Matcher definition above, after a Match has occurred, if the Platform reviews the Content and agrees the Content is a Photo of a cat, they should add the TruePositive Opinion to the Match.
-   - **_FalsePositive_** : A FalsePositive Opinion indicates that the Platform believes that the Signal should not be in the Dataset it has matched to. In our cat example from the Matcher definition above, after a Match has occurred, if the Platform reviews the Content and believes the Content is not a Photo of a cat, they should add the FalsePositive Opinion to the Match.
+   - **_TruePositive_** : A TruePositive Opinion indicates that the Platform believes that the Signal rightfully belongs to the Dataset it has matched to. In our cat example from the Matcher definition above, after a Match has occurred, if the Platform reviews the Content and agrees the Content is an Image of a cat, they should add the TruePositive Opinion to the Match.
+   - **_FalsePositive_** : A FalsePositive Opinion indicates that the Platform believes that the Signal should not be in the Dataset it has matched to. In our cat example from the Matcher definition above, after a Match has occurred, if the Platform reviews the Content and believes the Content is not an Image of a cat, they should add the FalsePositive Opinion to the Match.
    - _**Contribute**_ : Contributing is when a Platform elects to share its Signals, Opinions, or Matches with another Platform. Contributing allows Platforms to collaborate to solve common problems across the internet. It also allows Platforms to learn the value the Signals they share are providing to other Platforms. HMA makes contributing as easy as flipping a switch. [Look here to see how](https://github.com/facebook/ThreatExchange/wiki/How-to-disable-writebacks-to-ThreatExchange)
 
 
