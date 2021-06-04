@@ -1,6 +1,6 @@
 # HMA at a glance
 
-HMA was developed to help you keep your online community safe. It makes it easy for you get started on common trust-and-safety workflows. Here's a super-quick walk-through of the HMA system.
+HMA was developed to help you keep your online community safe. It makes it easy for you get started on common trust-and-safety / content integrity workflows. Here's a super-quick walk-through of the HMA system.
 
 HMA is ready-to-deploy to your AWS account. Your user's content is private. It does not leave your AWS account.
 
