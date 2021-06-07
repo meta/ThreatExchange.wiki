@@ -10,7 +10,7 @@ The ThreatExchange tab on the Settings page is used to configure Datasets read f
 * Writeback (Seen?): Controls whether or not the [Writebacker](https://github.com/facebook/ThreatExchange/wiki/Glossary) will writeback to ThreatExchange after a Match occurs. Can only be toggled if Dataset is active. For more Information, please refer to [this page](How-to-disable-writebacks-to-ThreatExchange).
 * save button : if fetcher active or write back is changed, **_Save_** button shows.
 * delete button : if the Dataset is not currently in use, _**Delete**_ button shows.
-![](https://github.com/facebook/ThreatExchange/blob/901a487ae42bbe59dad18be4d091481a771dbc2c/hasher-matcher-actioner/docs/images/Dataset.png)
+![](https://github.com/facebook/ThreatExchange/blob/72689d65457d66085a9d1b073d596fc04c92f722/hasher-matcher-actioner/docs/images/Dataset.png)
 
 # Sync Button
  When **_Sync_** button is clicked, HMA will update the list of Datasets available from ThreatExchange. If a new Dataset is available it will be added to this page. If a Datasets that was available is no longer available it will be disabled.
