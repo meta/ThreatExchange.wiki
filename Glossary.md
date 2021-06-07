@@ -24,6 +24,7 @@ _**Platform**_ : An social network with a community of users who can upload Cont
    - _**Dataset**_ : A collection of Signals who's Content is purportedly all related. For example, HMA may contain a cat Dataset of PDQ Hashes of cat Images.
    - _**MatchingAlgorithm**_ : An algorithm that can take a Signal and a Dataset and determine if the Signal is present in the Dataset.
    - _**Match**_ : The output of a MatchingAlgorithm. If a Match is created because a Signal was present in a Dataset, it _usually_ implies that the Content from which the Signal was derived fits the purpose of the Dataset. In our example from the Matcher definition above, a Match would imply the Content is _probably_ a picture of a cat.
+   - _**MatchedSignal**_ : The Signal in a Dataset which a piece of Content Matches
 
 ### Actioner
    - _**Action**_ : A method for notifying a system outside of HMA, usually the Platform, that a Match has occurred. For example, if we have a Dataset of cat images, after a piece of Content matches the Dataset, the Platform should be notified so that it can review the Content and, if it is truly a cat, remove it for violating the Platform's Community Standards. HMA currently supports only a single notification framework, Webhooks. Read more about configuring Actions in HMA [here](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset).
