@@ -1,12 +1,30 @@
 The [Actioner](Glossary#actioner) component of HMA controls how external systems are notified when a [Match](Glossary#matcher) is created. This is primarily used to communicate with the [Platform](Glossary#terms-and-concepts-used-in-hma) that deployed HMA.This document will describe how the Actioner makes decisions about who to notify and how it notifies them. 
 
-The decision layer of the Actioner is the [ActionRules](Glossary#actioner) framework. You can think You can think of ActionRules as an algorithm that takes Matches as input and Actions as output. When a Match is created, it has various [Classifications](Glossary#matcher) (sometimes also called Labels) which describe the Match such as where the [Content](Glossary#hasher) came from, what [Dataset](Glossary#matcher) it matched against, where that Dataset originated, and more. The ActionRules framework reads these Classifications and determines which Actions should be run.
+The decision layer of the Actioner is the [ActionRules](Glossary#actioner) framework. You can think You can think of an ActionRule as an algorithm that takes in a Match as input and outputs either a specific Action on no action. When a Match is created, it has various [Classifications](Glossary#matcher) (sometimes also called Labels) which describe the Match such as where the [Content](Glossary#hasher) came from, what [Dataset](Glossary#matcher) it matched against, where that Dataset originated, and more. The ActionRules framework reads these Classifications and determines which Actions should be run.
 
 Actions, in turn, specify how to notify the external system. Currently, there is only one method of notifying an external system, [Webhooks](Webhooks-Reference). Read about how to set up Webhooks [here](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset).
 
-## How to specify ActionRules
+Let's look at an example where you have 2 Datasets, one for Cats and one for Dogs. Your Platform has 3 systems for enforcing your [Community Standards](Glossary#other-terminology-used-in-content-moderation): High Severity (HS), Low Severity (LS), and Record Keeping (RK). On your Platform, cat images are a high severity violation and so cat images must be sent to the HS system. Dog images, however, are only a Low severity violation and can be handled by the LS system. For both cat and dog matches, we want to notify our Record Keeping system, RK.  
 
-## How to Specify Actions
+For each system, you'll need to create an Action that knows how to communicate with that system. This is done via Webhooks and you can find the details [here](Webhooks-Reference). We then need to set up a series of ActionRules for our logic. Specifically, we need 4 rules.
+
+Here you can see how our 4 ActionRules and 3 Actions would work to notify HighSeverity and RecordKeeping systems of a cat Match:
+
+Here you can see how our 4 ActionRules and 3 Actions would work to notify LowSeverity and RecordKeeping systems of a dog Match:
+
+
+## How to specify ActionRules
+ActionRules on the ActionRules tab of the Settings page. [This tutorial](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset#step-3---create-actionrule-to-trigger-your-action-when-a-match-occurs) explains how to use the page to define ActionRules
+
+Returning to our example, for an ActionRule like "Notify HS system if Cat" we'd specify it as follows:
+- **Name** : `Notify HS System If Cat`
+- **Labeled AS** : `[{"key":"BankIDClassification","value":"12345"}]`
+    - This field specifies the Classifications that must all be present of the 
+- **Not Labeled As** : `[]`
+
+- **Action** : `Notify HighSeverity`
+    - This field specifies which action should be called. The options here are auto-populated based on the Actions you have configured on the Actions tab of the settings page. You can see how to create Actions [here](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset#step-2---create-an-action-to-send-a-webhook)
+
 
 ## What Classifications are available and how to specify them
 
