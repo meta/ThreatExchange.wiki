@@ -13,7 +13,7 @@
 
 ### Tutorials
 * [Granting access to more users](Granting-access-to-more-users)
-* [Fetching data from ThreatExchange Privacy Groups]
+* [Fetching data from ThreatExchange Privacy Groups](Fetching-data-from-ThreatExchange)
 * [Manually submitting photos to HMA](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-Manually-Submitting-Photos-to-HMA)
 * [Programmatically submitting photos to HMA](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-Programmatically-Submitting-Photos-to-HMA)
 * [How do I setup a webhook to be called when my content matches a dataset?](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset)
