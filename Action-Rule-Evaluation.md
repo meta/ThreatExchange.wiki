@@ -15,7 +15,7 @@ Here you can see how our 4 ActionRules and 3 Actions would work to notify LowSev
 ![](https://github.com/facebook/ThreatExchange/blob/master/hasher-matcher-actioner/docs/images/ActionRule%20Dog%20Match%20Example.png)
 
 ## How to specify ActionRules
-ActionRules on the ActionRules tab of the Settings page. [This tutorial](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset#step-3---create-actionrule-to-trigger-your-action-when-a-match-occurs) explains how to use the page to define ActionRules
+ActionRules can be created and modified on the [ActionRules tab of the Settings page](The-Action-Rules-Page). [This tutorial](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset#step-3---create-actionrule-to-trigger-your-action-when-a-match-occurs) explains how to use the page to define ActionRules
 
 Returning to our example, for an ActionRule like "Notify HS system if Cat" we'd specify it as follows:
 - **Name** : `Notify HS System If Cat`
