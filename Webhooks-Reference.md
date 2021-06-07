@@ -78,11 +78,14 @@ When HMA sends a Webhook to your system is response to a Match the payload will 
 }
 ```
 
+
+
 ## Fields in Payload
 - **`content_key`** : A unique identifier for the [Content](Glossary#hasher) the Match resulted from,
 - **`content_hash`** : The [Signal](Glossary#hasher) derived from the Content which generated the Match. Currently always a [Hash](Glossary#hasher)
-- **`matching_banked_signals`** : A collection of [Signals](Glossary#hasher) which the Content matched. Note that a single piece of content can match one or more Signals in one or more [Datasets](Glossary#matcher)
-   
+- **`matching_banked_signals`** : A collection of [Signals](Glossary#hasher) which the Content matched (aka the [MatchedSignals](Glossary#matcher)). Note that a single piece of Content can match one or more Signals in one or more [Datasets](Glossary#matcher)
+   - `banked_content_id` : The ID of the MatchedSignal which the content Matched 
+   - `bank_id`: The ID of the Dataset which the MatchedSignal is present in
   "matching_banked_signals": [
     {
       "banked_content_id": "3898865936872123",
