@@ -9,9 +9,10 @@ Let's look at an example where you have 2 Datasets, one for Cats and one for Dog
 For each system, you'll need to create an Action that knows how to communicate with that system. This is done via Webhooks and you can find the details [here](Webhooks-Reference). We then need to set up a series of ActionRules for our logic. Specifically, we need 4 rules.
 
 Here you can see how our 4 ActionRules and 3 Actions would work to notify HighSeverity and RecordKeeping systems of a cat Match:
+![](https://github.com/facebook/ThreatExchange/blob/master/hasher-matcher-actioner/docs/images/ActionRule%20Cat%20Match%20Example.png)
 
 Here you can see how our 4 ActionRules and 3 Actions would work to notify LowSeverity and RecordKeeping systems of a dog Match:
-
+![](https://github.com/facebook/ThreatExchange/blob/master/hasher-matcher-actioner/docs/images/ActionRule%20Dog%20Match%20Example.png)
 
 ## How to specify ActionRules
 ActionRules on the ActionRules tab of the Settings page. [This tutorial](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset#step-3---create-actionrule-to-trigger-your-action-when-a-match-occurs) explains how to use the page to define ActionRules
