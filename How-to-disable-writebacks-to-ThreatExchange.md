@@ -5,8 +5,8 @@ So, you have setup the HMA instance within your AWS account and are submitting c
 <img src="https://github.com/facebook/ThreatExchange/blob/14505d09bc4587948b8790a04226d384d2da4326/hasher-matcher-actioner/docs/images/HMA-Settings-Page-Location.png" width="480px"/>
 
 * If you want to turn off `saw_this_too` reporting for all privacy-groups, you'll need to do the next step for all privacy-group cards.
-* On the privacy-group's card you want to toggle _off_ the 'Writeback' setting
-<img src="/facebook/ThreatExchange/blob/master/hasher-matcher-actioner/docs/images/HMA-TESettings-Privacy-Group-WritebackSeen-highlight.png?raw=true" alt="HMA-TESettings-Privacy-Group-WritebackSeen-highlight.png" width="400" height="400">
+* On the privacy-group's card you want to toggle _off_ the 'Writeback(Seen?)' setting
+<img src="/facebook/ThreatExchange/blob/master/hasher-matcher-actioner/docs/images/HMA-TESettings-Privacy-Group-WritebackSeen-highlight.png?raw=true" alt="HMA-TESettings-Privacy-Group-WritebackSeen-highlight.png" width="600" height="600">
 
 ### That's it, you're all set!
 
