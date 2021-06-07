@@ -13,12 +13,12 @@ The ThreatExchange tab on the Settings page is used to configure Datasets read f
 ![](https://github.com/facebook/ThreatExchange/blob/901a487ae42bbe59dad18be4d091481a771dbc2c/hasher-matcher-actioner/docs/images/Dataset.png)
 
 # Sync Button
- When "Sync" is clicked, HMA will update the list of Datasets available from ThreatExchange. If a new Dataset is available it will be added to this page. If a Datasets that was available is no longer available it will be disabled.
+ When **_Sync_** button is clicked, HMA will update the list of Datasets available from ThreatExchange. If a new Dataset is available it will be added to this page. If a Datasets that was available is no longer available it will be disabled.
 
 # Delete Button
-* When "Delete" is clicked, the Dataset will be removed from HMA
+ When _**Delete**_ button is clicked, the Dataset will be removed from HMA
 
 # Test Photos
 * Instructions on how to download images from copydays and use them to match.
-* Click Create button to create the testing config from copydays.
+* Select _**Create**_ button to create the testing config from copydays.
 ![](https://github.com/facebook/ThreatExchange/blob/901a487ae42bbe59dad18be4d091481a771dbc2c/hasher-matcher-actioner/docs/images/testphotos.png)
