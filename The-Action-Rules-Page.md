@@ -7,7 +7,7 @@ Select **_+_** button to create a new ActionRule, fill out all required fields, 
 * For more information, please refer to [this page](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset) 
 ![](https://github.com/facebook/ThreatExchange/blob/901a487ae42bbe59dad18be4d091481a771dbc2c/hasher-matcher-actioner/docs/images/Create%20ActionRule.png)
 # Edit an action rule
-Select **_pencil_** button to edit an action rule, make changes, click **√** to save or click **X** to cancel.
+Select **_pencil_** button to edit an action rule, make changes, click **_√_** to save or click **_X_** to cancel.
 ![](https://github.com/facebook/ThreatExchange/blob/24d1effd4f81bed6c97aa9feed3d32c427e40d0e/hasher-matcher-actioner/docs/images/edit%20action%20rules.png)
 # Delete an action rule
 Select **_trash bin_** button to delete an action rule. 
