@@ -9,3 +9,4 @@ You can start/stop fetching data from ThreatExchange for specific datasets.
 * Select _**Settings**_ in left bottom, go to ThreatExchange tab
 ![](https://github.com/facebook/ThreatExchange/blob/31d8c61a3f5c8f746db772157bf13f311bf1969c/hasher-matcher-actioner/docs/images/ThreatExchange%20tab.png)
 * Toggle off the _**Fetcher Active**_ for specific datasets
+![](![](https://github.com/facebook/ThreatExchange/blob/8ad29d12d96b52da6de8c607ac5a54f7633fea6d/hasher-matcher-actioner/docs/images/Fetcher%20Active.png))
