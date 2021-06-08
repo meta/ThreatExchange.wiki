@@ -1,0 +1,9 @@
+HMA is using [Fetcher](https://github.com/facebook/ThreatExchange/wiki/Glossary) to read [Signals](https://github.com/facebook/ThreatExchange/wiki/Glossary) and [Opinions](https://github.com/facebook/ThreatExchange/wiki/Glossary) from [ThreatExchange](https://developers.facebook.com/docs/threat-exchange/getting-started) to build [Datasets](https://github.com/facebook/ThreatExchange/wiki/Glossary) and keep them in sync. The [Fetcher](https://github.com/facebook/ThreatExchange/wiki/Glossary)(an AWS lambda function) is automatically running every 15 minutes by default, fetching data from ThreatExchange based on what [PrivacyGroups](https://github.com/facebook/ThreatExchange/wiki/Glossary) you have access to and build/update HMA datasets in S3 bucket. You can find the python code [here](https://github.com/facebook/ThreatExchange/blob/master/hasher-matcher-actioner/hmalib/lambdas/fetcher.py)
+# Change the frequency of the Fetcher
+We are using a Terraform variable to configure the frequency of fetching data from the [ThreatExchange](https://developers.facebook.com/docs/threat-exchange/getting-started). To change it, go to ```/ThreatExchange/hasher-matcher-actioner/terraform/terraform.tfvars``` and change the value of ```fetch_frequency```, rebuild and deploy the image. For example, if you want to change it to 10 minutes, you will do following steps: 
+* update ```fetch_frequency = "10 minutes"``` in **terraform.tfvars**  
+* go to terraform folder, run command ```terraform apply```
+# Start/Stop Fetching data from ThreatExchange
+You can start/stop fetching data from ThreatExchange for specific datasets.   
+* Select _**Settings**_ in left bottom, go to ThreatExchange tab
+* Toggle off the _**Fetcher Active**_ for specific datasets
