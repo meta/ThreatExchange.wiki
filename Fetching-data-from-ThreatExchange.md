@@ -2,8 +2,11 @@ HMA is using [Fetcher](https://github.com/facebook/ThreatExchange/wiki/Glossary)
 # Change the frequency of the Fetcher
 We are using a Terraform variable to configure the frequency of fetching data from the [ThreatExchange](https://developers.facebook.com/docs/threat-exchange/getting-started). To change it, go to ```/ThreatExchange/hasher-matcher-actioner/terraform/terraform.tfvars``` and change the value of ```fetch_frequency```, rebuild and deploy the image. For example, if you want to change it to 10 minutes, you will do following steps: 
 * update ```fetch_frequency = "10 minutes"``` in **terraform.tfvars**  
+![](https://github.com/facebook/ThreatExchange/blob/8ad29d12d96b52da6de8c607ac5a54f7633fea6d/hasher-matcher-actioner/docs/images/fetcher%20frequency.png)
 * go to terraform folder, run command ```terraform apply```
 # Start/Stop Fetching data from ThreatExchange
 You can start/stop fetching data from ThreatExchange for specific datasets.   
 * Select _**Settings**_ in left bottom, go to ThreatExchange tab
+![](https://github.com/facebook/ThreatExchange/blob/8ad29d12d96b52da6de8c607ac5a54f7633fea6d/hasher-matcher-actioner/docs/images/HMA-Settings-Page-Location.png)
 * Toggle off the _**Fetcher Active**_ for specific datasets
+![](https://github.com/facebook/ThreatExchange/blob/8ad29d12d96b52da6de8c607ac5a54f7633fea6d/hasher-matcher-actioner/docs/images/Fetcher%20Active.png)
