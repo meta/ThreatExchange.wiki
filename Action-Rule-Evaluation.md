@@ -29,19 +29,17 @@ Returning to our example, for an ActionRule like "Notify HS system if Cat" we'd 
 
 ## What Classifications are available and how to specify them
 Currently, Classifications must be specified for both the **Labeled As** and **Not Labeled As** fields by raw JSON. Specifically, the field must be a [JSON Array](https://www.w3schools.com/js/js_json_arrays.asp) of [JSON Objects](https://www.w3schools.com/js/js_json_objects.asp). Each JSON Objects must be in the shape of the following:
-* `{"key" : "BankIDClassification", "value" : "<DATASET-ID>"}
+
+* `{"key" : "BankIDClassification", "value" : "<DATASET-ID>"}`
    * Where `<DATASET-ID>` is replaced with the id of a [Dataset](Glossary#matcher) which can be found on the [ThreatExchange Settings page](ThreatExchange-Setting-Page)
    * If this Classification is present in the **Labeled As** field of an ActionRule, the Action will only be run on a Match if the Dataset in the Match is `<DATASET-ID>`
-* `{"key" : "BankedContentIDClassification", "value" : "<MATCHED-SIGNAL-ID>"}
-   * Where `<MATCHED-SIGNAL-ID>` is replaced with the id a Signal present in a Dataset. This ID will be different for different Sources. If the Source of the Dataset is ThreatExchange (`te`) the MatchedSignal ID is the [Indicator](Glossary#fetcher) ID. You can view the MatchedSignal ID for a Match between a piece of Content and a Signal on the [Content Details page](Content-Details). The MatchedSignal ID is at the bottom of the page under "Matches"
-   * If this Classification is present in the **Labeled As** field of an ActionRule, the Action will only be run on a Match if the MatchedSignal ID in the match is `<MATCHED-SIGNAL-ID>`
-* `{"key" : "BankSourceClassification", "value" : "<SOURCE>"}
+
+* `{"key" : "BankSourceClassification", "value" : "<SOURCE>"}`
    * Where `<SOURCE>` is replaced with a [Source](Glossary#fetcher)
    * If this Classification is present in the **Labeled As** field of an ActionRule, the Action will only be run on a Match if the Source of the Dataset in the Match is `<SOURCE>`
     * The following sources are available:
        * `te` for ThreatExchange
 
-
-TODO:
-- Enumerate the Classifications which are available to the ActionRules
-- Describe syntax to define Classifications for must_have_labels and must_not_have_labels in the UI or fix
+* `{"key" : "BankedContentIDClassification", "value" : "<MATCHED-SIGNAL-ID>"}`
+   * Where `<MATCHED-SIGNAL-ID>` is replaced with the id a Signal present in a Dataset. This ID will be different for different Sources. If the Source of the Dataset is ThreatExchange (`te`) the MatchedSignal ID is the [Indicator](Glossary#fetcher) ID. You can view the MatchedSignal ID for a Match between a piece of Content and a Signal on the [Content Details page](Content-Details). The MatchedSignal ID is at the bottom of the page under "Matches"
+   * If this Classification is present in the **Labeled As** field of an ActionRule, the Action will only be run on a Match if the MatchedSignal ID in the match is `<MATCHED-SIGNAL-ID>`
