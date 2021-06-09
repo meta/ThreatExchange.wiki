@@ -20,7 +20,7 @@ ActionRules can be created and modified on the [ActionRules tab of the Settings 
 Returning to our example, for an ActionRule like "Notify HS system if Cat" we'd specify it as follows:
 - **Name** : `Notify HS System If Cat`
     - A unique name for the ActionRule
-- **Labeled AS** : `[{"key":"BankIDClassification","value":"12345"}]`
+- **Labeled A** : `[{"key":"BankIDClassification","value":"12345"}]`
     - This field specifies the Classifications that must all be present on the Match for the ActionRule to trigger the specified Action. If our cat Dataset has id `12345`, the above text would specify all cat Matches on the cat Dataset should cause this rule to trigger the Action
 - **Not Labeled As** : `[]`
    - This field specifies Classifications that may not present on the Match if the ActionRule is to trigger the Action. We do not need this feild for our example so we leave it blank
@@ -28,6 +28,19 @@ Returning to our example, for an ActionRule like "Notify HS system if Cat" we'd 
     - This field specifies which action should be called. The options here are auto-populated based on the Actions you have configured on the Actions tab of the settings page. You can see how to create Actions [here](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset#step-2---create-an-action-to-send-a-webhook)
 
 ## What Classifications are available and how to specify them
+Currently, Classifications must be specified for both the **Labeled As** and **Not Labeled As** fields by raw JSON. Specifically, the field must be a [JSON Array](https://www.w3schools.com/js/js_json_arrays.asp) of [JSON Objects](https://www.w3schools.com/js/js_json_objects.asp). Each JSON Objects must be in the shape of the following:
+* `{"key" : "BankIDClassification", "value" : "<DATASET-ID>"}
+   * Where `<DATASET-ID>` is replaced with the id of a [Dataset](Glossary#matcher) which can be found on the [ThreatExchange Settings page](ThreatExchange-Setting-Page)
+   * If this Classification is present in the **Labeled As** field of an ActionRule, the Action will only be run on a Match if the Dataset in the Match is `<DATASET-ID>`
+* `{"key" : "BankedContentIDClassification", "value" : "<MATCHED-SIGNAL-ID>"}
+   * Where `<MATCHED-SIGNAL-ID>` is replaced with the id a Signal present in a Dataset. This ID will be different for different Sources. If the Source of the Dataset is ThreatExchange (`te`) the MatchedSignal ID is the [Indicator](Glossary#fetcher) ID. You can view the MatchedSignal ID for a Match between a piece of Content and a Signal on the [Content Details page](Content-Details). The MatchedSignal ID is at the bottom of the page under "Matches"
+   * If this Classification is present in the **Labeled As** field of an ActionRule, the Action will only be run on a Match if the MatchedSignal ID in the match is `<MATCHED-SIGNAL-ID>`
+* `{"key" : "BankSourceClassification", "value" : "<SOURCE>"}
+   * Where `<SOURCE>` is replaced with a [Source](Glossary#fetcher)
+   * If this Classification is present in the **Labeled As** field of an ActionRule, the Action will only be run on a Match if the Source of the Dataset in the Match is `<SOURCE>`
+    * The following sources are available:
+       * `te` for ThreatExchange
+
 
 TODO:
 - Enumerate the Classifications which are available to the ActionRules
