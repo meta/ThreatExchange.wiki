@@ -2,6 +2,7 @@ So, you have setup the HMA instance within your AWS account and are submitting c
 
 
 * **From the HMA UI, click on the settings link on the bottom left of the page, go to ThreatExchange tab**
+
 ![](https://github.com/facebook/ThreatExchange/blob/31d8c61a3f5c8f746db772157bf13f311bf1969c/hasher-matcher-actioner/docs/images/ThreatExchange%20tab.png)
 
 * To turn on and off ```saw_this_too``` and opinion change write backs toggle _**Writeback(Seen?)**_
