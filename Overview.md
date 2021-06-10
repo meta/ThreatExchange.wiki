@@ -6,7 +6,7 @@ HMA was developed to help you keep your online community safe. It makes it easy 
 
 HMA is ready-to-deploy to your AWS account. Your user's content is private. It does not leave your AWS account.
 
-## Pull and synchronize datasets ThreatExchange data
+## Pull and synchronize datasets from ThreatExchange
 [ThreatExchange](https://developers.facebook.com/docs/threat-exchange/) is a platform where participating organizations share [Signals](Glossary#hasher) of potentially violating [Content](Glossary#hasher) using a convenient, structured, and easy-to-use API that provides privacy controls to enable sharing with only desired groups.
 
 The HMA system automatically pulls in data for [PrivacyGroups](Glossary#fetcher) you are a member of and keeps it up to date.
