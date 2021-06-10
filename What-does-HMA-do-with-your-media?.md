@@ -1,4 +1,4 @@
-Let's take the example of a photo. It is the simplest to explain. Once submitted, a photo goes through three phases in the HMA system.
+Let's take the example of a photo. Once submitted, a photo goes through three phases in the HMA system.
 
 This is shown graphically below.
 
