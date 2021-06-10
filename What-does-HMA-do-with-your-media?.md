@@ -22,4 +22,4 @@ Matching PDQ hashes along with their details (name, id and tags of the collabora
 
 ## Privacy
 
-During all the above phases, the raw content of the image never leaves your cloud provider account. ThreatExchange does not receive hashes from HMA during this flow. If you have configured the setting, hashes of the images found on ThreatExchange get a `saw_this_too` reaction.
+During all the above phases, the raw content of the image never leaves your cloud provider account. ThreatExchange does not receive hashes from HMA during this flow. If you have configured the setting, hashes of the images found on ThreatExchange get a `saw_this_too` reaction. Learn how to control that setting](https://github.com/facebook/ThreatExchange/wiki/How-to-disable-writebacks-to-ThreatExchange).
