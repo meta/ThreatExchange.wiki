@@ -4,6 +4,8 @@ This is shown graphically below.
 
 ![Graphic showing what happens to an uploaded photo](https://github.com/facebook/ThreatExchange/blob/f8cabae8d151a4b68588adfa0454d48af95c7277/hasher-matcher-actioner/docs/images/what-happens-to-photos.png)
 
+Note: Video with MD5 hashing is not supported yet.
+
 ### Hashing Phase
 
 For photos, the supported hashing algorithm is PDQ. We apply the PDQ algorithm and get a hash. This is passed on to the matching phase.
