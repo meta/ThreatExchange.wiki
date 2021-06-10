@@ -2,6 +2,8 @@
 
 HMA was developed to help you keep your online community safe. It makes it easy for you get started on common trust-and-safety / content integrity workflows. Here's a super-quick walk-through of the HMA system.
 
+![Graphic showing HMA running within your cloud account](https://raw.githubusercontent.com/facebook/ThreatExchange/master/hasher-matcher-actioner/docs/images/HMA-Boundaries-Overview.png)
+
 HMA is ready-to-deploy to your AWS account. Your user's content is private. It does not leave your AWS account.
 
 ## Pull and synchronize datasets ThreatExchange data
