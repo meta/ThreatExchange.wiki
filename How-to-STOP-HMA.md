@@ -11,7 +11,7 @@ We can't imagine any reason why you would ever want to shut down HMA but if your
 
 But before I tell you that command I need to give all the mandatory warnings!
 
-**This will permanently delete EVERYTHING in HMA - all data and all Configurations. It will wipe AWS clean**
+**This will permanently delete EVERYTHING in HMA - all data and all configurations. It will wipe AWS clean**
 
 **Make _really really_ sure you want to do this and you don't want to just pause HMA using the steps above**
 
