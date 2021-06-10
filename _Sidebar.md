@@ -20,7 +20,7 @@
 * [Disabling writebacks: How to not report matches to ThreatExchange](How-to-disable-writebacks-to-ThreatExchange)
 * [Reporting matches as False Positive or True Positive to ThreatExchange]
 * [Calling a separate API when a True Positive match repeats]
-* [STOP or PAUSE the system]
+* [STOP or PAUSE the system](How-to-STOP-HMA)
 
 ### Advanced Tutorials
 * [Viewing logs of various components of the system]
