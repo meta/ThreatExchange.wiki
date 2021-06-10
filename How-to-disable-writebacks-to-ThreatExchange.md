@@ -1,8 +1,8 @@
 So, you have setup the HMA instance within your AWS account and are submitting content and getting flagged photos. But you want to stop reporting the `saw_this_too` opinion to ThreatExchange. Here's how you go about doing that.
 
 
-* **From the HMA UI, click on the settings link on the bottom left of the page**
-<img src="https://github.com/facebook/ThreatExchange/blob/14505d09bc4587948b8790a04226d384d2da4326/hasher-matcher-actioner/docs/images/HMA-Settings-Page-Location.png" width="480px"/>
+* **From the HMA UI, click on the settings link on the bottom left of the page, go to ThreatExchange tab**
+![](https://github.com/facebook/ThreatExchange/blob/31d8c61a3f5c8f746db772157bf13f311bf1969c/hasher-matcher-actioner/docs/images/ThreatExchange%20tab.png)
 
 * To turn on and off ```saw_this_too``` and opinion change write backs toggle _**Writeback(Seen?)**_
     * This will need to be done individually for all desired datasets
