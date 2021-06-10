@@ -16,10 +16,10 @@ For PDQ hashes, checking equality is not enough. We must compute the distance of
 
 ### Actioning Phase
 
-Matching PDQ hashes along with their details (name, id and tags of the collaboration where the match was reported, match distance etc) are evaluated against your configured action rules. If any action rule is applicable, its action is performed.
+When a match occurs, relevant details, for example the name, id and tags of the matching collaboration are evaluated against your configured action rules. If any action rule is applicable, the connected action is performed.
 
 ---
 
 ## Privacy
 
-During all the above phases, the raw content of the image never leaves your cloud provider account. ThreatExchange does not receive hashes from HMA during this flow. If you have configured the setting, hashes of the images found on ThreatExchange get a `saw_this_too` reaction. Learn how to control that setting](https://github.com/facebook/ThreatExchange/wiki/How-to-disable-writebacks-to-ThreatExchange).
+During all the above phases, the raw content of the image never leaves your cloud provider account. ThreatExchange does not receive hashes from HMA during this flow. If you have configured the setting, hashes of the images found on ThreatExchange get a `saw_this_too` reaction. [Learn how to control that setting](https://github.com/facebook/ThreatExchange/wiki/How-to-disable-writebacks-to-ThreatExchange).
