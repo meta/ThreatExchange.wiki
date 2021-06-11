@@ -1,13 +1,18 @@
-This Submit API (and it associated [UI page](Submit-Content)) is the way [Content](Glossary#hasher) enters HMA. 
+The Content Submissions API allows you to send [Content](Glossary#content) from your platform to be ingested into the HMA system. 
 
-API Fields
+Since HMA can't see into your platform, it will use your own platform's content ID schema for deduplication and logging, and the resultant actions from content evaluation will include the content ID (as well as any `additional_fields` you've added at submission time). As long as you upload the same content with the same parameters, the API is idempotent. Re-using the same id with different parameters (especially `content_bytes_url_or_file_type`) results in undefined behavior.
+
+See Also:
+The [Submit Content UI page](Submit-Content)) that calls this API.
+
+Parameters
 -------
 - `submission_type` (string, one of):
     - `POST_URL_UPLOAD`
     - `DIRECT_UPLOAD`
     - `FROM_URL`
 - `content_id` (string)
-    - unique identifier used to track Content through HMA
+    - your platform's id for this content
 - `content_type` (string, one of):
     - `PHOTO`
 - `content_bytes_url_or_file_type` expected value depends on `submission_type`
@@ -18,13 +23,7 @@ API Fields
     - Added to as metadata on the Content 
     - If submitted via the UI they will be of the form ‘key:value’
 
-Upon submission to `/submit/`
+Response
 -------
-A Content object will be created or updated:
-- Based on `content_id`, local records like `additional_fields` and `submission_times` will be written. 
-- Once the Content is copied to our local store, it will be passed along to the rest of the system for [Hashing](Glossary#hasher), [Matching](Glossary#matcher), and possibly [Actioning](Glossary#actioner).
-- Warning:  The API will overwrite old Content uploaded with the same `content_id`. HMA will replace the existing Content metadat and [Hash](Glossary#hasher) with the newly uploaded content.
-        - If Matches and Actions are already being propagated based on the original submission system behavior, is no longer well defined. 
-        - This functionality is not restricted to allow for easy resubmission of the same Content and id pair.
-        - Best practice is submitting the same unique identifier used in the system submitting content to your deployed HMA. 
+`Status: 200 OK` - The content was successfully uploaded and ingested into HMA
 
