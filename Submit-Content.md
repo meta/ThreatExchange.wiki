@@ -10,9 +10,8 @@ To submit Content from the UI, first select a submission type. Currently we supp
 - From URL
    - Provide the system a URL from which it will send a get request for the content data.
 
-- Unique ID for Content
-    - This unique identifier is used to track content through the system and is used to create a record upon submission.
-    - Warning:  The current behavior of this page is to attempt an overwrite, meaning submitting different content under the same content ID will replace the existing content data and hash.
+You must then provide a unique ID for the Content. This unique identifier is used to track content through the system and is used to create a record upon submission.
+   - Warning: The UI will overwrite old Content uploaded with the same `content_id`. HMA will replace the existing Content metadata and Hash with the newly uploaded Content. 
         - If matches and actions are already being propagated based on the original submission system, behavior is no longer well defined. 
         - This functionality is not restricted to allow for easy resubmission of the same content and id pair. It is important to be mindful of this. 
         - Best practice is submitting the same unique identifier used in the system submitting content to your deployed HMA. 
