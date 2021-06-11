@@ -1,4 +1,4 @@
-This Submit API (and it associated [UI page](Submit-Content)) is the way content enters the system. 
+This Submit API (and it associated [UI page](Submit-Content)) is the way [Content](Glossary#hasher) enters HMA. 
 
 API Fields
 -------
@@ -7,13 +7,13 @@ API Fields
     - `DIRECT_UPLOAD`
     - `FROM_URL`
 - `content_id` (string)
-    - unique identifier used to track content through the system
+    - unique identifier used to track Content through HMA
 - `content_type` (string, one of):
     - `PHOTO`
 - `content_bytes_url_or_file_type` expected value depends on `submission_type`
-    - file_type  (used to create signed url in `POST_URL_UPLOAD`)
-    - image_bytes (decoded and copied in `DIRECT_UPLOAD`)
-    - url_to_image (where to send a get request for image in `FROM_URL`)
+    - file_type  (used to create signed url. Used if `submission_type` is `POST_URL_UPLOAD`)
+    - image_bytes (bytes for of an image which. decoded and copied. Used if `submission_type` is `DIRECT_UPLOAD`)
+    - url_to_image (URL to send a get request for image. Used if `submission_type` is `FROM_URL`)
 - `additional_fields` (list of strings)
     - Added to record for `content_id` 
     - If submitted via the UI they will be of the form ‘key:value’
