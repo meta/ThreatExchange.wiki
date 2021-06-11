@@ -1,5 +1,3 @@
-Content Submission API
-
 This Submit API (and it associated [UI page](Submit-Content) ) is the way content enters the system. 
 
 API Fields
