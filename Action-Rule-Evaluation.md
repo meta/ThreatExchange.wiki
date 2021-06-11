@@ -20,7 +20,7 @@ ActionRules can be created and modified on the [ActionRules tab of the Settings 
 Returning to our example, for an ActionRule like "Notify HS system if Cat" we'd specify it as follows:
 - **Name** : `Notify HS System If Cat`
     - A unique name for the ActionRule
-- **Labeled A** : `[{"key":"BankIDClassification","value":"12345"}]`
+- **Labeled As** : `[{"key":"BankIDClassification","value":"12345"}]`
     - This field specifies the Classifications that must all be present on the Match for the ActionRule to trigger the specified Action. If our cat Dataset has id `12345`, the above text would specify all cat Matches on the cat Dataset should cause this rule to trigger the Action
 - **Not Labeled As** : `[]`
    - This field specifies Classifications that may not present on the Match if the ActionRule is to trigger the Action. We do not need this feild for our example so we leave it blank
