@@ -3,7 +3,7 @@ A [Webhook](Glossary#actioner) is  configurable [HTTP request](https://en.wikipe
 # Webhook Response Payload
 When HMA sends a Webhook to your system is response to a Match the payload will look something like this:
 
-```
+```javascript
 {
   "content_key": "images/storm-2021-05-27-1f3d9958-cfb5-40c8-9cc8-5f4c96ac08e1-200100.jpg",
   "content_hash": "361da9e6cf1b72f5cea0344e5bb6e70939f4c70328ace762529cac704297354a",
