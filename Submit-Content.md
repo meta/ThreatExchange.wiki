@@ -2,9 +2,7 @@ Content Enters HMA in two ways: the [Content Submissions API](Content-Submission
 
 Form Details
 --------
-Each submission from the UI is composed of the following fields:
-- Submission Type
-    - Currently three methods of submitting content data are supported. 
+To submit Content from the UI, first select a submission type. Currently we support three methods Content submission: 
         - Upload
             - Basic upload of an image to the system (Implementation detail: 2 step request using signed s3 urls).
         - Direct Upload (~faster but only works for images < 3.5MB)
