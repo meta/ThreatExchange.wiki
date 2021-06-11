@@ -1,4 +1,4 @@
-The Submit API and this associated UI page is the way content enters the system. For API specifics see [Content Submissions API]. Currently content submitted will be copied to the HMA datastore and passed along to the rest of the system for hashing, matching, and possibly actioning.
+The Submit API and this associated UI page is the way content enters the system. For API specifics see [Content Submissions API](Content-Submissions-API). Currently content submitted will be copied to the HMA datastore and passed along to the rest of the system for hashing, matching, and possibly actioning.
 
 Form Details
 --------
