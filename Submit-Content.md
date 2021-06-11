@@ -3,12 +3,12 @@ Content Enters HMA in two ways: the [Content Submissions API](Content-Submission
 Form Details
 --------
 To submit Content from the UI, first select a submission type. Currently we support three methods Content submission: 
-        - Upload
-            - Basic upload of an image to the system (Implementation detail: 2 step request using signed s3 urls).
-        - Direct Upload (~faster but only works for images < 3.5MB)
-            - Often faster but more limited version of upload (Implementation detail: 1 step by directly encoding the image data in first request).
-        - From URL
-            - Provide the system a URL from which it will send a get request for the content data.
+- Upload
+   - Basic upload of an image to the system (Implementation detail: 2 step request using signed s3 urls).
+- Direct Upload (~faster but only works for images < 3.5MB)
+   - Often faster but more limited version of upload (Implementation detail: 1 step by directly encoding the image data in first request).
+- From URL
+   - Provide the system a URL from which it will send a get request for the content data.
 
 - Unique ID for Content
     - This unique identifier is used to track content through the system and is used to create a record upon submission.
