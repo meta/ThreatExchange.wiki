@@ -6,7 +6,7 @@
 * [How does your media flow through the HMA?](How-does-your-media-flow-through-HMA%3F)
 
 ### Pages
-[Matches](The-Matches-Page) | [Submit Content] | [Content Details](Content-Details)
+[Matches](The-Matches-Page) | [Submit Content](Submit-Content) | [Content Details](Content-Details)
 
 ### Settings Pages
 [ThreatExchange](ThreatExchange-Setting-Page) | [Action](The-Action-Page) | [Action Rules](The-Action-Rules-Page)
