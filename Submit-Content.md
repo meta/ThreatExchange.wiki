@@ -16,13 +16,11 @@ You must then provide a unique ID for the Content. This unique identifier is use
         - This functionality is not restricted to allow for easy resubmission of the same content and id pair. It is important to be mindful of this. 
         - Best practice is submitting the same unique identifier used in the system submitting content to your deployed HMA. 
 
-- [Optional] Additional Fields
-    - Along with a Unique ID you can also submit additional fields that will be recorded along with the content data. 
-    - On submission:
-        - The form takes each entry from the `key` and `value`
-        - Concatenates them with a `:` delimiter
-        - Appends them to a record for that content id
+Along with a unique ID, you can also submit additional fields that will be recorded along with the Content and propagated through out HMA and to [Actions](Glossary#actioner) on the other end. On submission:
+- The form takes each entry from the `key` and `value`
+- Concatenates them with a `:` delimiter
+- Appends them to a record for that Content id
 
 On Submit
 ---------
-You will be prompted with a link to a new page with the submitted content details. Once processed this details page and the match page will be populated with any matches found and resulting actions the system triggers. 
+You will be prompted with a link to a new page with the submitted [Content Details](Content-Details). Once processed, this details page and [the Match page](The-Matches-Page) will be populated with any [Matches](Glossary#matcher) found and resulting Actions the system triggers.
