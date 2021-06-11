@@ -23,7 +23,7 @@ Returning to our example, for an ActionRule like "Notify HS system if Cat" we'd 
 - **Labeled As** : `[{"key":"BankIDClassification","value":"12345"}]`
     - This field specifies the Classifications that must all be present on the Match for the ActionRule to trigger the specified Action. If our cat Dataset has id `12345`, the above text would specify all cat Matches on the cat Dataset should cause this rule to trigger the Action
 - **Not Labeled As** : `[]`
-   - This field specifies Classifications that may not present on the Match if the ActionRule is to trigger the Action. We do not need this feild for our example so we leave it blank
+   - This field specifies Classifications that may not present on the Match if the ActionRule is to trigger the Action. We do not need this field for our example so we leave it blank
 - **Action** : `Notify HighSeverity`
     - This field specifies which action should be called. The options here are auto-populated based on the Actions you have configured on the Actions tab of the settings page. You can see how to create Actions [here](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset#step-2---create-an-action-to-send-a-webhook)
 
