@@ -1,7 +1,7 @@
-A [Webhook](Glossary#actioner) is  configurable [HTTP request](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) sent to a [Platform](Glossary#terms-and-concepts-used-in-hma)'s system that contains a JSON object describing the [Match](Glossary#matcher) for the Platform to process. HMA allows you to configure when Webhooks are sent, what URL address they are sent to, and with what parameters. Read more about Webhooks as a concept [here](https://sendgrid.com/blog/whats-webhook/). Read more about configuring Webhook Actions in HMA [here](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset).
+A [Webhook](Glossary#actioner) is a configurable [HTTP request](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) sent to a [Platform](Glossary#terms-and-concepts-used-in-hma)'s system that contains a JSON object describing the [Match](Glossary#matcher) for the Platform to process. HMA allows you to configure Action Rules and Actions that control when Webhooks are called, and what URL address they are sent to (and with what parameters and headers), respectively. Read more about Webhooks as a concept [here](https://sendgrid.com/blog/whats-webhook/). Read more about configuring Webhook Actions in HMA [here](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset).
 
 # Webhook Response Payload
-When HMA sends a Webhook to your system is response to a Match the payload will look something like this:
+When HMA calls a Webhook in response to a Match, the payload will look something like this:
 
 ```javascript
 {
@@ -81,16 +81,16 @@ When HMA sends a Webhook to your system is response to a Match the payload will 
 
 
 ## Fields in Payload
-- **`content_key`** : A unique identifier for the [Content](Glossary#hasher) the Match resulted from,
-- **`content_hash`** : The [Signal](Glossary#hasher) derived from the Content which generated the Match. Currently always a [Hash](Glossary#hasher)
-- **`matching_banked_signals`** : A collection of [Signals](Glossary#hasher) which the Content matched (aka the [MatchedSignals](Glossary#matcher)). Note that a single piece of Content can match one or more Signals in one or more [Datasets](Glossary#matcher)
-   - `banked_content_id` : The ID of the MatchedSignal which the content Matched 
-   - `bank_id`: The ID of the Dataset which the MatchedSignal is present in
-   - `source_id` : The Source of the Dataset. `te` implies the Source is [ThreatExchange](Glossary#fetcher)
+- **`content_key`** : A unique identifier for the [Content](Glossary#hasher) the Match resulted from.
+- **`content_hash`** : The [Signal](Glossary#hasher) derived from the Content which generated the Match. Currently always a [Hash](Glossary#hasher).
+- **`matching_banked_signals`** : A collection of [Signals](Glossary#hasher) which the Content matched (aka the [MatchedSignals](Glossary#matcher)). Note that a single piece of Content can match one or more Signals in one or more [Datasets](Glossary#matcher).
+   - `banked_content_id` : The ID of the MatchedSignal which the content Matched .
+   - `bank_id`: The ID of the Dataset which the MatchedSignal is present in.
+   - `source_id` : The Source of the Dataset. `te` implies the Source is [ThreatExchange](Glossary#fetcher).
    - `classifications` : [Classifications](Glossary#matcher) of the present about the MatchedSignal stored as key-value pairs. 
-- **`action_label`** : The name of the [Action](Glossary#actioner) which triggered this Webhook to be called at the time it was triggered. See above for payload type
-- **`action_rules`** : A collection of [ActionRules](Glossary#actioner) which triggered the Action above. Note that there may be multiple ActionRules which, when evaluated, all trigger the same Action. In this case, the Action will only be executed once
-   - `name`: The name of the ActionRule at the time it was evaluated
-   - `action_label`: The Action which this ActionRule was configured to trigger
+- **`action_label`** : The name of the [Action](Glossary#actioner) which triggered the Webhook to be called at the time it was triggered. See above for payload type.
+- **`action_rules`** : A collection of [ActionRules](Glossary#actioner) which triggered the Action. Note that there may be multiple ActionRules which, when evaluated, all trigger the same Action. In this case, the Action will only be executed once.
+   - `name`: The name of the ActionRule at the time it was evaluated.
+   - `action_label`: The Action which the ActionRule was configured to trigger.
    - `must_have_labels` : A collection of [Classifications](Glossary#matcher) which must be present on the Match for the Action to be invoked. Read more about how the Actioner uses Classifications [here](Action-Rule-Evaluation).
    - `must_not_have_labels` : A collection of [Classifications](Glossary#matcher) which must NOT be present on the Match for the Action to be invoked. Read more about how the Actioner uses Classifications [here](Action-Rule-Evaluation).
