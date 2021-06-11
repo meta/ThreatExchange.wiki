@@ -2,14 +2,14 @@ This Submit API (and it associated [UI page](Submit-Content)) is the way content
 
 API Fields
 -------
-- `submission_type` (one of):
+- `submission_type` (string, one of):
     - `POST_URL_UPLOAD`
     - `DIRECT_UPLOAD`
     - `FROM_URL`
 - `content_id` (string)
     - unique identifier used to track content through the system
-- `content_type` (one of):
-    - `PHOTO` (currently only supported value)
+- `content_type` (string, one of):
+    - `PHOTO`
 - `content_bytes_url_or_file_type` expected value depends on `submission_type`
     - file_type  (used to create signed url in `POST_URL_UPLOAD`)
     - image_bytes (decoded and copied in `DIRECT_UPLOAD`)
@@ -17,7 +17,6 @@ API Fields
 - `additional_fields` (list of strings)
     - Added to record for `content_id` 
     - If submitted via the UI they will be of the form ‘key:value’
-	
 
 Upon submission to `/submit/`
 -------
