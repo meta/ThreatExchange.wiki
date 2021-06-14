@@ -18,7 +18,7 @@
 * [Programmatically submitting photos to HMA](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-Programmatically-Submitting-Photos-to-HMA)
 * [How do I setup a webhook to be called when my content matches a dataset?](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset)
 * [Disabling writebacks: How to not report matches to ThreatExchange](How-to-disable-writebacks-to-ThreatExchange)
-* [Reporting matches as False Positive or True Positive to ThreatExchange]
+* [Reporting matches as False Positive or True Positive to ThreatExchange](Reporting-Opinions)
 * [Calling a separate API when a True Positive match repeats]
 * [STOP or PAUSE the system](How-to-STOP-HMA)
 
