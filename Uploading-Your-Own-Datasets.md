@@ -1,0 +1,1 @@
+HMA currently does not support uploading [LocalDatasets](Glossary#fetcher). There is a workaround that involves interacting with the AWS backend directly. Reach out to the [ThreatExchange team here](mailto:threatexchange@fb.com)
