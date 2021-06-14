@@ -9,9 +9,10 @@ Even for Platforms which already have robust Trust & Safety programs, there are 
 
 # How to Provide Opinions about Content
 
-It's easy to report Opinions through the HMA UI. From the [Content Details Page](Content-Details) page, you can view all Matches for a piece of Content. Click the Opinion button for a Match row and mark the Content as TruePositive or FalsePositive. When you do so, the Source of the Matched Dataset will be notified of your Opinion.
+It's easy to report Opinions through the HMA UI. From the [Content Details Page](Content-Details) page, you can view all Matches for a piece of Content. Click the Opinion button for a Match row and mark the Content as TruePositive or FalsePositive. When you do so, the Source of the Matched Dataset will be notified of your Opinion. If you have already provide
 
 A few things to note:
+- You cannot change an opinion directly from TruePositive to FalsePositive (or vice-versa). You must first remove the TruePositive, wait for the changes to propagate, then mark FalsePositive.
 - Opinions correspond to Matches not to [Content](Glossary#hasher). Since a single piece of Content can Match multiple [Datasets](Glossary#matcher) and can Match multiple Signals within a single Dataset, one piece of content can be marked both TruePositive and FalsePositive.
 - After you provide an Opinion for a piece of Content, it can take several minutes to save as the Source of the Dataset is notified. While your Opinion is being sent to the Source and being read again, you cannot update the Opinion. This can take several minutes depending on how often you are Fetching data. While your Opinion is being propagated, the box will appear grey.
 
