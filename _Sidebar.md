@@ -9,7 +9,7 @@
 [Matches](The-Matches-Page) | [Submit Content](Submit-Content) | [Content Details](Content-Details)
 
 ### Settings Pages
-[ThreatExchange](ThreatExchange-Setting-Page) | [Action](The-Action-Page) | [Action Rules](The-Action-Rules-Page)
+[ThreatExchange](ThreatExchange-Settings-Page) | [Action](The-Action-Page) | [Action Rules](The-Action-Rules-Page)
 
 ### Tutorials
 * [Granting access to more users](Granting-access-to-more-users)
