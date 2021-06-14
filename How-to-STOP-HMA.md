@@ -10,11 +10,11 @@ To stop performing Actions as the result of a Match you can delete all the Actio
 To stop Fetching updates to a [Dataset](Glossary#matcher) if that Dataset originated from a [ThreatExchange](Glossary#fetcher) PrivacyGroup, navigate to the [ThreatExchange Settings Page](ThreatExchange-Settings-Page) and for each PrivacyGroup switch the "Fetcher Active" toggle off. This will keep the Dataset static, no new Signals will be read from ThreatExchange and no Signals will be deleted when they are removed from ThreatExchange. The Dataset will continue to Match Content as normal if the "Matcher Active" toggle is on.
 
 # Shut it all down... PERMANENTLY
-We can't imagine any reason why you would ever want to shut down HMA but if your mind is set you can do so with a simple command 
+We can't imagine any reason why you would ever want to shut down HMA, but, if your mind is set, you can do so with a simple command 
 
 But before I tell you that command I need to give all the mandatory warnings!
 
-**This will permanently delete EVERYTHING in HMA - all data and all configurations. It will wipe AWS clean**
+**This will _permanently_ delete EVERYTHING in HMA - all data and all configurations. It will wipe AWS clean**
 
 **Make _really really_ sure you want to do this and you don't want to just pause HMA using the steps above**
 
