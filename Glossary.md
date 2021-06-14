@@ -38,6 +38,7 @@ _**Platform**_ : An social network with a community of users who can upload Cont
    - _**PrivacyGroup (aka Collaboration)**_ : The ThreatExchange-specific term for a Dataset. PrivacyGroups also contain the concept of privacy which controls who has access to the Dataset. This enables you to contribute Signals and Opinions with specific Platforms rather than all Platforms on ThreatExchange. Read more [here](https://developers.facebook.com/docs/threat-exchange/reference/apis/threat-privacy-group/)
    - _**Application**_ : The ThreatExchange-specific term for a Platform. This is used to specify the privacy of Signals shared via ThreatExchange
    - _**Indicator**_ : The ThreatExchange-specific term for Content.
+   - _**Tag**_ : The ThreatExchange-specific term for Classification.
    - _**LocalDatasets**_ : HMA can be used as a standalone integrity product without access to ThreatExchange or any other Source. To use HMA without other Sources you will need to provide your own Datasets. See how [here](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-Uploading-Datasets-to-HMA)
 
 ### Writebacker
