@@ -20,6 +20,7 @@
 * [Disabling writebacks: How to not report matches to ThreatExchange](How-to-disable-writebacks-to-ThreatExchange)
 * [Reporting matches as False Positive or True Positive to ThreatExchange](Reporting-Opinions)
 * [Calling a separate API when a True Positive match repeats]
+* [Uploading Your Own Datasets](Uploading-Your-Own-Datasets)
 * [STOP or PAUSE the system](How-to-STOP-HMA)
 
 ### Advanced Tutorials
