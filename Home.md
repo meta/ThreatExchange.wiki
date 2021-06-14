@@ -25,7 +25,7 @@ HMA can pull in data from Facebook's ThreatExchange API (if you are a member) an
 * [How to Notify My System when My Content Matches a Dataset?](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset)
 * [Granting access to more users](Granting-access-to-more-users)
 * [Disabling writebacks: How to not report matches to ThreatExchange](How-to-disable-writebacks-to-ThreatExchange)
-* [Reporting matches as False Positive or True Positive to ThreatExchange]
+* [Reporting matches as False Positive or True Positive to ThreatExchange](Reporting-Opinions)
 * [Calling a separate API when a True Positive match repeats]
 * [STOP or PAUSE the system](How-to-STOP-HMA)
 
