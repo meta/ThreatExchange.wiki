@@ -16,3 +16,6 @@ A few things to note:
 - Opinions correspond to Matches not to [Content](Glossary#hasher). Since a single piece of Content can Match multiple [Datasets](Glossary#matcher) and can Match multiple Signals within a single Dataset, one piece of content can be marked both TruePositive and FalsePositive.
 - After you provide an Opinion for a piece of Content, it can take several minutes to save as the Source of the Dataset is notified. While your Opinion is being sent to the Source and being read again, you cannot update the Opinion. This can take several minutes depending on how often you are Fetching data. While your Opinion is being propagated, the box will appear grey.
 
+![](https://github.com/facebook/ThreatExchange/blob/master/hasher-matcher-actioner/docs/images/Content%20Details%20Page.png)
+
+![](https://github.com/facebook/ThreatExchange/blob/master/hasher-matcher-actioner/docs/images/Remove%20Opinion.png)
