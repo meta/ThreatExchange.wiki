@@ -1,10 +1,11 @@
-Stopping or Pausing all of HMA is easy but requires you to know exactly what you want to stop.
+Stopping or Pausing HMA is easy but requires you to know exactly what you want to stop.
 
-# Stop Everything
+# Stop [Matching](Glossary#matcher) (and subsequent [Actions](Glossary#actioner)
+To stop Matching on all [Content](Glossary#hasher) flowing into HMA, Navigate to the [ThreatExchange Settings Page](ThreatExchange-Settings-Page)
+
+# Stop Sending an Action
 
 # Stop Fetching
-
-# Stop Sending action
 
 # Shut it all down... PERMANENTLY
 We can't imagine any reason why you would ever want to shut down HMA but if your mind is set you can do so with a simple command 
