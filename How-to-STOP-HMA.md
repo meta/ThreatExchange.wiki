@@ -3,7 +3,7 @@ Stopping or Pausing HMA is easy but requires you to know exactly what you want t
 # Stop [Matching](Glossary#matcher) (and subsequent [Actions](Glossary#actioner))
 To stop Matching on all [Content](Glossary#hasher) flowing into HMA, navigate to the [ThreatExchange Settings Page](ThreatExchange-Settings-Page) and for each [PrivacyGroup](Glossary#fetcher) switch the "Matcher Active" toggle off. This will stop Matching all content against that PrivacyGroup.
 
-# Stop Sending an Actions
+# Stop Sending Actions
 To stop performing Actions as the result of a Match you can delete all the ActionRules from the [ActionRules Page](The-Action-Rules-Page#delete-an-action-rule). This will still log when Matches occur but no Actions will be executed.
 
 # Stop Fetching From ThreatExchange
