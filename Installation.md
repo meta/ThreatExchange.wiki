@@ -36,10 +36,12 @@ After Terraform creates the environment it will provide you with several outputs
 ```
 Navigating to the given URL will direct you to the HMA UI.
 
-You may need to grant user access. To do that you can follow this tutorial
+You may need to grant user access. To do that you can follow [this tutorial](Granting-access-to-more-users)
 
 
-# Optional Further steps
+# Further Install steps
+
+## Connect To ThreatExchange
 
 ## Customize configuration
 Now that you have deployed a working version you can edit the default configuration by adding to the `terraform/terraform.tfvars` file. You can build off the example file `terraform/terraform.tfvars.example`. Here you can add your [ThreatExchange](Glossary#fetcher) AccessToken (navigate [here](https://developers.facebook.com/tools/accesstoken/) to get an access token).
