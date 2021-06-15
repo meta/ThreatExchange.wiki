@@ -26,10 +26,9 @@ HMA can pull in data from Facebook's ThreatExchange API (if you are a member) an
 * [Granting access to more users](Granting-access-to-more-users)
 * [Disabling writebacks: How to not report matches to ThreatExchange](How-to-disable-writebacks-to-ThreatExchange)
 * [Reporting matches as False Positive or True Positive to ThreatExchange](Reporting-Opinions)
-* [Calling a separate API when a True Positive match repeats]
 * [STOP or PAUSE the system](How-to-STOP-HMA)
 
-### Advanced Tutorials
+### Advanced Tutorials - COMING SOON
 * [Viewing logs of various components of the system]
 * [Installing HMA within a VPC]
 
