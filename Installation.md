@@ -38,9 +38,7 @@ Navigating to the given URL will direct you to the HMA UI.
 
 You may need to grant user access. To do that you can follow [this tutorial](Granting-access-to-more-users)
 
-# Further Install steps
-
-## Connect To ThreatExchange
+## Step 4: Connect To ThreatExchange
 HMA is most powerful when connected to [ThreatExchange](Glossary#fetcher). To connect HMA to ThreatExchange, you'll need an [Application](Glossary#fetcher) on the Facebook GraphAPI that has access to ThreatExchange. You can read more about ThreatExchange [here](https://developers.facebook.com/docs/threat-exchange/getting-started) and can create an Application [here](https://developers.facebook.com/programs/threatexchange)
 
 Once you have an Application with ThreatExchange access you can [navigate here](https://developers.facebook.com/tools/accesstoken/) to get the App's AccessToken. Then run the following commands to add the access token to your `terrraform/terraform.tfvars` file and rebuild HMA:
@@ -50,7 +48,9 @@ $ echo 'te_api_token = "<YOUR-ACCESS-TOKEN-HERE>"' >> terraform/terraform.tfvars
 $ make dev_create_instance
 ```
 
+Once this is completed, you can navigate to the [ThreatExchange Settings Page](ThreatExchange-Settings-Page) and [press the "Sync" Button](ThreatExchange-Settings-Page#sync-button) to load the list of ThreatExchange [Datasets](Glossary#matcher) you have access to.
 
-## Customize configuration
-Now that you have deployed a working version you can edit the default configuration by adding to the `terraform/terraform.tfvars` file. You can build off the example file `terraform/terraform.tfvars.example`. Here you can add your [ThreatExchange](Glossary#fetcher) AccessToken (navigate [here](https://developers.facebook.com/tools/accesstoken/) to get an access token).
+# Next Steps
+Once you've installed HMA, you can check out our many [other tutorials](wiki#tutorials). A good place to start is with [Manually Submitting Photos to HMA](Tutorial:-Manually-Submitting-Photos-to-HMA) and [Getting notified when a Match occurs](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset)
+
 
