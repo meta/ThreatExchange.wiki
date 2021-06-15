@@ -21,18 +21,17 @@ There are [several ways to clone a repo](https://docs.github.com/en/github/creat
 ```$ cd ThreatExchange/hasher-matcher-actioner```
 
 ## Step 3: Make a Docker image and deploy to HMA
-Run the following commands:
+First, make sure you have configured the aws cli by running `aws configure`. Then run the following commands:
 ```bash
-# Before doing this step, make sure to configure the aws cli with `aws configure`
 $ make dev_create_configs  # Will populate a terraform.tfvars backend.tf with default names
-# Optional: edit terraform.tfvars backend.tf to your preference for names of services
 $ make docker  # Will build the image from the local copy of the repo
 $ make dev_create_instance  # This will upload docker to AWS and then start the instance
-# At this point, you can interact with the service
-$ make dev_destroy_instance  # This will wipe your instance completely, leaving no resources on the cloud
 ```
+When running `dev_create_instance` you will be prompted for a ThreatExchange API Token. If you have the token provide it otherwise you cna leave blank for now.
 
-## Step 3: Set up configuration
+You will be prompted "Do you want to perform these actions?". Type "yes"
+
+## Step 4: Set up configuration
 You will need to create a file `terraform/terraform.tfvars`. You can build off the example file `terraform/terraform.tfvars.example`. Not all fields in the example are required. The the only reuire
 ```
 prefix = # ENVIRONMENT_PREFIX
