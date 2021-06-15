@@ -1,3 +1,4 @@
+(WIP @BarrettOlson)
 This page displays the details for the submitted piece of content. Including: Submit Time, Hash, Action Event History, and any Matches.
 
 There are two ways to navigate to this details page.
