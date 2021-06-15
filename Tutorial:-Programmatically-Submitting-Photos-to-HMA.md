@@ -1,19 +1,19 @@
-Beyond using the [Submit Content Page](Submit-Content) to submit to HMA. The [Submit API](Content-Submissions-API) can be used to submit Content to the system. See [How does your media flow through the HMA?](How-does-your-media-flow-through-HMA?) for details on what happens to your data next.
+Beyond using the [Submit Content Page](Submit-Content) to submit to HMA. The [Submit API](Content-Submissions-API) can be used to submit [Content](Glossary#hasher) to the system. See [How does your media flow through the HMA?](How-does-your-media-flow-through-HMA?) for details on what happens to your data next.
 
 To walk through this tutorial you need to have [successfully deployed HMA](Installation) and [gotten access to to the system](Granting-access-to-more-users).
 
 Examples
 -----------
-Content is submitted to the system via a post request. The following are code example in python that submit an image to the system in all three currently supported ways:
+Content is submitted to the system via a POST HTTP request. The following are code example in python that submit an image to the system in all three currently supported ways:
 
-The python code for these examples uses the following values/assumptions :
+For these python examples...
 
 * The deployed system and associated api can be reached at `https://abcd1234.execute-api.us-east-1.amazonaws.com/`
 * The content want to submit can be found on at `/path/to/file`
     * or via the url `https://presigned-url-to-the-image.xyz/abc`
 
-* The content is an image of type jpeg
-* `API_TOKEN` is an freshly authenticated access token
+* The Content is an image of type `jpeg`
+* `API_TOKEN` is an freshly authenticated AWS access token
 
 
 
