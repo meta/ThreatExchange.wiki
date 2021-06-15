@@ -1,5 +1,5 @@
 ### First Steps
-[Overview](Overview) | [Installation](Installation) | [Glossary of Terms](Glossary)
+[Overview](Overview) | [Installation](Installation) | [Glossary](Glossary)
 
 ### Concepts
 * [What does HMA do with your media?](What-does-HMA-do-with-your-media%3F)
