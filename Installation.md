@@ -19,7 +19,11 @@ There are [several ways to clone a repo](https://docs.github.com/en/github/creat
 $ git clone git@github.com:facebook/ThreatExchange.git
 ```
 
-## Step 2: Make a Docker image and deploy to HMA
+## Step 2: Create an AWS Elastic Container Registry
+After logging in to your AWS account, navigate to https://console.aws.amazon.com/ecr/repositories and click "Create Repository". Create a new private repository named `hma-lambda-dev`
+
+
+## Step 3: Make a Docker image and deploy to HMA
 First, make sure you have configured the aws cli by running `aws configure`. Then run the following commands:
 ```bash
 $ cd ThreatExchange/hasher-matcher-actioner
@@ -38,7 +42,7 @@ Navigating to the given URL will direct you to the HMA UI.
 
 You may need to grant user access. To do that you can follow [this tutorial](Granting-access-to-more-users)
 
-## Step 3: Connect To ThreatExchange
+## Step 4: Connect To ThreatExchange
 HMA is most powerful when connected to [ThreatExchange](Glossary#fetcher). To connect HMA to ThreatExchange, you'll need an [Application](Glossary#fetcher) on the Facebook GraphAPI that has access to ThreatExchange. You can read more about ThreatExchange [here](https://developers.facebook.com/docs/threat-exchange/getting-started) and can create an Application [here](https://developers.facebook.com/programs/threatexchange)
 
 Once you have an Application with ThreatExchange access you can [navigate here](https://developers.facebook.com/tools/accesstoken/) to get the App's AccessToken. Then run the following commands to add the access token to your `terrraform/terraform.tfvars` file and rebuild HMA:
