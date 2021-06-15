@@ -13,7 +13,7 @@ HMA uses several packages that you must install before you can deploy HMA:
 
 TODO: Create an ECR repository if it is not possible to use public docker images for lambdas.
 
-## Step 1: Clone this repo:
+## Step 1: Clone this repo
 There are [several ways to clone a repo](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository-from-github/cloning-a-repository). The easiest is to, using the command line navigate to the location you'd like to install HMA and run
 ```$ git clone git@github.com:facebook/ThreatExchange.git```
 
@@ -31,22 +31,17 @@ When running `dev_create_instance` you will be prompted for a ThreatExchange API
 
 You will be prompted "Do you want to perform these actions?". Type "yes"
 
-## Step 4: Set up configuration
-You will need to create a file `terraform/terraform.tfvars`. You can build off the example file `terraform/terraform.tfvars.example`. Not all fields in the example are required. The the only reuire
-```
-prefix = # ENVIRONMENT_PREFIX
-organization = # a name or acronym for your organization (use only lower case alpha a-z, and, optionally, hyphens)
-log_retention_in_days = # DAYS to retain logs
-include_cloudfront_distribution = true
-te_api_token = "<threat-exchange-api-token>"
-collab_file = "collabs_example.json"
-use_shared_user_pool = false # if true, run terraform apply from /authentication-shared terraform and use its outputs for webapp_and_api_shared_user_pool_id and webapp_and_api_shared_user_pool_client_id
-webapp_and_api_shared_user_pool_id = # output when terraform apply is run from /authentication-shared directory
-webapp_and_api_shared_user_pool_client_id = # output when terraform apply is run from /authentication-shared directory
+After Terraform creates the environment it will provide you with several outputs. One of these outputs should look like:
 ```
 
+```
+Navigating to the given URL will direct you to the HMA UI.
+
+You may need to grant user access. To do that you can follow this tutorial
 
 
-## Configuration
+# Optional Further steps
 
-Before you terraform your HMA deployment, there are a few configuration files you need to adjust.
+## Customize configuration
+Now that you have deployed a working version you can edit the default configuration by adding to the `terraform/terraform.tfvars` file. You can build off the example file `terraform/terraform.tfvars.example`. Here you can add your [ThreatExchange](Glossary#fetcher) AccessToken (navigate [here](https://developers.facebook.com/tools/accesstoken/) to get an access token).
+
