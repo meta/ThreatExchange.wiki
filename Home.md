@@ -39,5 +39,3 @@ HMA can pull in data from Facebook's ThreatExchange API (if you are a member) an
 * [Webhooks](Webhooks-Reference)
 * [PDQ Hashing](https://github.com/facebook/ThreatExchange/tree/master/pdq#readme)
 
-### FAQ
-
