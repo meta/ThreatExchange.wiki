@@ -1,4 +1,4 @@
-This page displays the details for the submitted piece of content. 
+This page displays the details for the submitted piece of [Content](Glossary#hasher). 
 
 There are two ways to navigate to this details page.
 - After successfully submitting on the Submit Content Page.
