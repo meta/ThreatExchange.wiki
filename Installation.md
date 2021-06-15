@@ -32,7 +32,7 @@ You will be prompted "Do you want to perform these actions?". Type "yes"
 
 After Terraform creates the environment it will provide you with several outputs. One of these outputs should look like:
 ```
-
+ui_url = "jeberl-org-jeberl-hma-webapp.s3-website-us-east-1.amazonaws.com"
 ```
 Navigating to the given URL will direct you to the HMA UI.
 
