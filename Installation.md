@@ -23,9 +23,8 @@ There are [several ways to clone a repo](https://docs.github.com/en/github/creat
 ## Step 3: Make a Docker image and deploy to HMA
 First, make sure you have configured the aws cli by running `aws configure`. Then run the following commands:
 ```bash
-$ make dev_create_configs  # Will populate a terraform.tfvars backend.tf with default names
 $ make docker  # Will build the image from the local copy of the repo
-$ make dev_create_instance  # This will upload docker to AWS and then start the instance
+$ make dev_create_instance
 ```
 When running `dev_create_instance` you will be prompted for a ThreatExchange API Token. If you have the token provide it otherwise you cna leave blank for now.
 
