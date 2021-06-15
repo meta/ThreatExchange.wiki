@@ -1,6 +1,4 @@
-(WIP @BarrettOlson)
-
-This page displays the details for the submitted piece of content. Including: Timestamps, Generated Hash, Action Event History, and any Matches.
+This page displays the details for the submitted piece of content. 
 
 There are two ways to navigate to this details page.
 - After successfully submitting on the Submit Content Page.
@@ -9,7 +7,8 @@ There are two ways to navigate to this details page.
 This page has four distinct sections 
 - Image/Content (blurred unless hovered over)
 - Content Details
-- Action History
+  - Such as timestamps, provided fields, generated hashes
+- Action Events
   - History of actions taken by system
 - Signals Matched
   - This page can be used to review submitted content that resulted in a match and [reporting matches as False Positive or True Positive to ThreatExchange](Reporting-Opinions).
