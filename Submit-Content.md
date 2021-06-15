@@ -1,5 +1,7 @@
 Content Enters HMA in two ways: the [Content Submissions API](Content-Submissions-API) and the Content Submission UI page. Currently, Content submitted will be copied to the HMA datastore and passed along to the rest of the system for [Hashing](Glossary#hasher), [Matching](Glossary#matcher), and possibly [Actioning](Glossary#actioner).
 
+![](https://github.com/facebook/ThreatExchange/blob/master/hasher-matcher-actioner/docs/images/Submit%20Content.png)
+
 Form Details
 --------
 To submit Content from the UI, first select a submission type. Currently we support three methods Content submission: 
