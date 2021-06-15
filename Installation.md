@@ -38,10 +38,18 @@ Navigating to the given URL will direct you to the HMA UI.
 
 You may need to grant user access. To do that you can follow [this tutorial](Granting-access-to-more-users)
 
-
 # Further Install steps
 
 ## Connect To ThreatExchange
+HMA is most powerful when connected to [ThreatExchange](Glossary#fetcher). To connect HMA to ThreatExchange, you'll need an [Application](Glossary#fetcher) on the Facebook GraphAPI that has access to ThreatExchange. You can read more about ThreatExchange [here](https://developers.facebook.com/docs/threat-exchange/getting-started) and can create an Application [here](https://developers.facebook.com/programs/threatexchange)
+
+Once you have an Application with ThreatExchange access you can [navigate here](https://developers.facebook.com/tools/accesstoken/) to get the App's AccessToken. Then run the following commands to add the access token to your `terrraform/terraform.tfvars` file and rebuild HMA:
+
+```
+$ echo 'te_api_token = "<YOUR-ACCESS-TOKEN-HERE>"' >> terraform/terraform.tfvars
+$ make dev_create_instance
+```
+
 
 ## Customize configuration
 Now that you have deployed a working version you can edit the default configuration by adding to the `terraform/terraform.tfvars` file. You can build off the example file `terraform/terraform.tfvars.example`. Here you can add your [ThreatExchange](Glossary#fetcher) AccessToken (navigate [here](https://developers.facebook.com/tools/accesstoken/) to get an access token).
