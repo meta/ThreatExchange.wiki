@@ -1,6 +1,6 @@
 The ThreatExchange tab on the Settings page is used to configure Datasets read from ThreatExchange PrivacyGroups. 
 # Dataset Details
-A dataset is a collection of Signals who's Content is purportedly all related. HMA uses dataset as the data source for the [Matcher](https://github.com/facebook/ThreatExchange/wiki/Glossary). In the ThreatExchange tab, we are displaying some information and configuration settings for each dataset. 
+A dataset is a collection of Signals who's Content is purportedly all related. HMA uses dataset as the data source for the [Matcher](https://github.com/facebook/ThreatExchange/wiki/Glossary#Matcher). In the ThreatExchange tab, we are displaying some information and configuration settings for each dataset. 
 * **Dataset Name** : Read from the PrivacyGroup in ThreatExchange, currently non-editable. If the PrivacyGroup is currently in use, the background color is blue. If not, it's gray.
 * **Information** : shows the description of each dataset.
 * **ID** : Read from the PrivacyGroup in ThreatExchange, currently non-editable.
