@@ -9,7 +9,7 @@ This page has four distinct sections
 - Content Details
   - Such as timestamps, provided fields, generated hashes
 - Action Events
-  - History of actions taken by system
+  - History of [actions](The-Action-Page) taken by system
 - Signals Matched
   - This page can be used to review submitted content that resulted in a match and [reporting matches as False Positive or True Positive to ThreatExchange](Reporting-Opinions).
 
