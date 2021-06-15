@@ -1,4 +1,4 @@
-This page displays all [Matches](https://github.com/facebook/ThreatExchange/wiki/Glossary#matcher) and [ContentId](https://github.com/facebook/ThreatExchange/wiki/Glossary#hasher), Matched in Dataset, Submitted time for each [Match](https://github.com/facebook/ThreatExchange/wiki/Glossary#matcher).
+This page displays all [Matches](https://github.com/facebook/ThreatExchange/wiki/Glossary#matcher) and [_**ContentId**_](https://github.com/facebook/ThreatExchange/wiki/Glossary#hasher), _**Matched in Dataset**_, _**Submitted time**_ for each [Match](https://github.com/facebook/ThreatExchange/wiki/Glossary#matcher).
 
 # Select one Match
 Select one [Match](https://github.com/facebook/ThreatExchange/wiki/Glossary#matcher) and it will display:
