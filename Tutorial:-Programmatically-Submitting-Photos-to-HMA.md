@@ -1,8 +1,8 @@
-Beyond using the Submit Content [Page](Submit-Content) to submit to HMA. The Submit [API](Content-Submissions-API) can be used to submit content to the system. See [How does your media flow through the HMA?](How-does-your-media-flow-through-HMA?) for the post submission details.
+Beyond using the [Submit Content Page](Submit-Content) to submit to HMA. The [Submit API](Content-Submissions-API) can be used to submit Content to the system. See [How does your media flow through the HMA?](How-does-your-media-flow-through-HMA?) for details on what happens to your data next.
 
-Given that you have successfully deployed HMA [Link to deploying HMA] and have access [link] You would be set up to walk through this example. 
+To walk through this tutorial you need to have [successfully deployed HMA](Installation) and [gotten access to to the system](Granting-access-to-more-users).
 
-Examples 
+Examples
 -----------
 Content is submitted to the system via a post request. The following are code example in python that submit an image to the system in all three currently supported ways:
 
