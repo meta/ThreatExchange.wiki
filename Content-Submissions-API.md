@@ -42,7 +42,7 @@ The payload of the response depends on `submission_type`:
 ```
 {
   "content_id": "12345",
-  "file_type": "PHOTO",
+  "file_type": "image/jpeg",
   "presigned_url": "www.example.com"
 }
 ```
