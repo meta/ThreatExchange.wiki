@@ -2,8 +2,8 @@ This page displays all [Matches](https://github.com/facebook/ThreatExchange/wiki
 
 ![](https://github.com/facebook/ThreatExchange/blob/b6149266a50315bad11f47f5b79bca53bbe6d452/hasher-matcher-actioner/docs/images/Matches%20Page%201.png)
 
-# Select one Match
-Select one [Match](https://github.com/facebook/ThreatExchange/wiki/Glossary#matcher) and it will display:
+# Select a Match
+When you select a [Match](https://github.com/facebook/ThreatExchange/wiki/Glossary#matcher) it will display:
 * **Image/Content** (blurred unless hovered over)
 * **Content details** : last submitted time
 * **Additional Fields**
