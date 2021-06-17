@@ -9,9 +9,8 @@ HMA uses several packages that you must install before you can deploy HMA:
 1. [aws cli](https://aws.amazon.com/cli/)
 2. [jq cli](https://stedolan.github.io/jq/)
 3. [terraform cli](https://www.terraform.io/downloads.html)
-4. [Docker](https://www.docker.com/)
-
-TODO: Create an ECR repository if it is not possible to use public docker images for lambdas.
+4. [npm](https://www.npmjs.com/get-npm)
+5. [Docker](https://www.docker.com/)
 
 ## Step 1: Clone this repo
 There are [several ways to clone a repo](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository-from-github/cloning-a-repository). The easiest is to, using the command line, navigate to the location you'd like to install HMA and run
@@ -36,14 +35,14 @@ You will be prompted "Do you want to perform these actions?". Type "yes"
 
 After Terraform creates the environment it will provide you with several outputs. One of these outputs should look like:
 ```
-ui_url = "jeberl-org-jeberl-hma-webapp.s3-website-us-east-1.amazonaws.com"
+ui_url = "jeberl-example-org-hma-webapp.s3-website-us-east-1.amazonaws.com"
 ```
 Navigating to the given URL will direct you to the HMA UI.
 
 You may need to grant user access. To do that you can follow [this tutorial](Granting-access-to-more-users)
 
 ## Step 4: Connect To ThreatExchange
-HMA is most powerful when connected to [ThreatExchange](Glossary#fetcher). To connect HMA to ThreatExchange, you'll need an [Application](Glossary#fetcher) on the Facebook GraphAPI that has access to ThreatExchange. You can read more about ThreatExchange [here](https://developers.facebook.com/docs/threat-exchange/getting-started) and can create an Application [here](https://developers.facebook.com/programs/threatexchange)
+HMA is most useful when connected to [ThreatExchange](Glossary#fetcher). To connect HMA to ThreatExchange, you'll need an [Application](Glossary#fetcher) on the Facebook GraphAPI that has access to ThreatExchange. You can read more about ThreatExchange [here](https://developers.facebook.com/docs/threat-exchange/getting-started) and can create an Application [here](https://developers.facebook.com/programs/threatexchange)
 
 Once you have an Application with ThreatExchange access you can [navigate here](https://developers.facebook.com/tools/accesstoken/) to get the App's AccessToken. Then run the following commands to add the access token to your `terrraform/terraform.tfvars` file and rebuild HMA:
 
@@ -55,6 +54,6 @@ $ make dev_create_instance
 Once this is completed, you can navigate to the [ThreatExchange Settings Page](ThreatExchange-Settings-Page) and [press the "Sync" Button](ThreatExchange-Settings-Page#sync-button) to load the list of ThreatExchange [Datasets](Glossary#matcher) you have access to.
 
 # Next Steps
-Once you've installed HMA, you can check out our many [other tutorials](wiki#tutorials). A good place to start is with [Manually Submitting Photos to HMA](Tutorial:-Manually-Submitting-Photos-to-HMA) and [Getting notified when a Match occurs](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset)
+Once you've installed HMA, you can check out our [tutorials](wiki#tutorials). A good place to start is with [Manually Submitting Photos to HMA](Tutorial:-Manually-Submitting-Photos-to-HMA) and [Getting notified when a Match occurs](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset)
 
 
