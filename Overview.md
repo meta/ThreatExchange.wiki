@@ -23,6 +23,10 @@ You can configure HMA to call a [Webhook](Glossary#actioner) in your system if a
 
 If you spend some time doing human review on Content that has been flagged by HMA, you can send your [Opinion](Glossary#writebacker) back to ThreatExchange. Using this feature, you can automatically take an [Action](Glossary#actioner) (call another webhook) on Content that you have previously reviewed.
 
+## Performance and Scalability
+
+HMA has been tested at 2000 images per second. The performance is a function of provisioned capacity on your AWS account resources. HMA can perform at higher scales if provided `AWS Lambda Concurrency` and `AWS DynamoDB Write Units`.
+
 ----
 
 Take the next step: deploy the HMA system into your AWS account! It barely takes a minute!
