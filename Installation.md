@@ -30,7 +30,7 @@ $ cd ThreatExchange/hasher-matcher-actioner
 $ make docker  # Will build the image from the local copy of the repo
 $ make dev_create_instance
 ```
-### Storing deployed state remotely `backend.tf`
+### Storing deployed state remotely
 Note: unless you have created a `backend.tf` file you will be met with the following prompt:
 ```
 terraform state will only be stored locally unless a backend.tf file is configured. 
