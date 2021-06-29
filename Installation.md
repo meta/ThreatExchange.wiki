@@ -21,6 +21,7 @@ $ git clone git@github.com:facebook/ThreatExchange.git
 ## Step 2: Create an AWS Elastic Container Registry
 After logging in to your AWS account, navigate to https://console.aws.amazon.com/ecr/repositories and click "Create Repository". Create a new private repository named `hma-lambda-dev`
 
+You will likely also want access to an permanent s3 bucket where you can remotely store your terraform state(s), the name of which you'll need as part of the next step.
 
 ## Step 3: Make a Docker image and deploy to HMA
 First, make sure you have configured the aws cli by running `aws configure`. Then run the following commands:
@@ -29,8 +30,19 @@ $ cd ThreatExchange/hasher-matcher-actioner
 $ make docker  # Will build the image from the local copy of the repo
 $ make dev_create_instance
 ```
-When running `dev_create_instance` you will be prompted for a ThreatExchange API Token. If you have the token provide it otherwise you cna leave blank for now.
+### Storing deployed state remotely `backend.tf`
+Note: unless you have created a `backend.tf` file you will be met with the following prompt:
+```
+terraform state will only be stored locally unless a backend.tf file is configured. 
+Create a backend.tf? to use custom s3 bucket first: export TF_STATE_S3_BUCKET=bucket_name [y/N]
+```
+Anything other than 'y' will skip creating 'backend.tf'; entering 'y' will run `./scripts/write_backend_config.sh > terraform/backend.tf` which uses ENV values (or fb dev specific defaults) to populate a [backend configuration](https://www.terraform.io/docs/language/settings/backends/configuration.html). To overwrite the bucket used (likely necessary) run: `export TF_STATE_S3_BUCKET=<tf_state_bucket_name>` before `make dev_create_instance`
 
+### ThreatExchange API Token
+
+When running `dev_create_instance` you will be prompted for a ThreatExchange API Token. If you have the token provide it otherwise you can leave blank for now.
+
+### Complete deployment
 You will be prompted "Do you want to perform these actions?". Type "yes"
 
 After Terraform creates the environment it will provide you with several outputs. One of these outputs should look like:
