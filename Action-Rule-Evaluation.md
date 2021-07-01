@@ -42,6 +42,7 @@ There are several types of Classification options that you can add to an Action 
    * If used with `=`, the Action will only be run on a Match if the [MatchedSignal](Glossary#matcher) has the given ID. This ID will be different for different Sources. If the Source of the Dataset is ThreatExchange (`te`) the MatchedSignal ID is the [Indicator](Glossary#fetcher) ID. You can view the MatchedSignal ID for a Match between a piece of Content and a Signal on the [Content Details page](Content-Details). The MatchedSignal ID is at the bottom of the page under "Matches"
    * If used with `≠`, the Action will not be run on a Match if the [MatchedSignal](Glossary#matcher) has the given ID.
 
-* `{"key" : "Classification", "value" : "<MATCHED-SIGNAL-CLASSIFICATION>"}`
-   * Where `<MATCHED-SIGNAL-CLASSIFICATION>` is replaced with a string of a Classification on the MatchedSignal. These Classifications are provided by the Source of the Dataset. If the Source is ThreatExchange, the MatchedSignal Classifications will be [Tags](Glossary#fetcher) on the [Indicator](Glossary#fetcher)
-   * If this Classification is present in the **Labeled As** field of an ActionRule, the Action will only be run on a Match if the MatchedSignal in the match has the Classification `<MATCHED-SIGNAL-CLASSIFICATION>`
+* MatchedSignal
+   * If used with `=`, the Action will only be run on a Match if the [MatchedSignal](Glossary#matcher) has the Classification. MatchedSignal objects can have one or more string Classifications associated with them such as `true_positive`. These Classifications are provided by the Source of the Dataset. If the Source is ThreatExchange, the MatchedSignal Classifications will be [Tags](Glossary#fetcher) on the [Indicator](Glossary#fetcher) 
+   * If used with `≠`, the Action will only be run on a Match if the [MatchedSignal](Glossary#matcher) does not have the Classification.
+
