@@ -19,7 +19,7 @@ Now that you have your client endpoint set up, you'll want to configure HMA to n
 ## Step 3 - Create [ActionRule](Glossary#actioner) to trigger your Action when a Match occurs
 Having created an Action to notify our endpoint, you now need to specify when that Action should be called. ActionRules are how you define the logic for when to call an Action after a Match. Navigate to the "Action Rules" tab of the "Settings" page and press the "+" button to create an ActionRule.
 
-Give the rule a unique name and, under the "Labeled As" column, add a [Classification](Glossary#matcher) specifying the cat Dataset. For example, if the cat Dataset has id `12345` you can set Labeled As to `[{"key":"BankIDClassification","value":"12345"}]` and Not Labeled AS to `[]`. Checkout the [ActionRule Reference documentation](Action-Rule-Evaluation) for more descriptions of these fields and additional customization options.
+Give the rule a unique name and, under the "Classification" column, add a [Classification](Glossary#matcher) specifying the cat Dataset. For example, if the cat Dataset has id `12345` add a Classifiation `DatasetID = 12345`. Checkout the [ActionRule Reference documentation](Action-Rule-Evaluation) for more descriptions of these fields and additional customization options.
 
 Finally, set the "Action" column to the Action we created in step 2 and press the save checkmark when done.
 
