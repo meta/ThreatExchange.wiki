@@ -2,7 +2,7 @@ ActionRules tab is used to configure [ActionRules](Glossary#actioner). ActionRul
 # Create an ActionRule
 Select **_+_** button to create a new ActionRule, fill out all required fields, select an Action which the ActionRule should trigger on a Match, and click **_√_** to save or click **_X_** to cancel.
 * Name has to be unique
-* You can add Datasets in _**Labeled As**_ column so that an action can be triggered when matches found based on those datasets. You can also add datasets in _**Not Labeled As**_ column to stop triggering actions for specific datasets.Checkout the [ActionRule Reference documentation](Action-Rule-Evaluation) for more descriptions of these fields and additionally customization options.  
+* Add Classifications options to the Classifications column to configure when the Action should be triggered such as only for Matches to a specific [Dataset](Glossary#matcher). Checkout the [ActionRule Reference documentation](Action-Rule-Evaluation) for more descriptions of these fields and additionally customization options.  
 * Please note once you select the action for an action rule, in order to make any changes or delete the action, you will have to remove the relationship between the action and the action rule first. 
 * For more information, please refer to [this page](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset) 
 ![](https://github.com/facebook/ThreatExchange/blob/901a487ae42bbe59dad18be4d091481a771dbc2c/hasher-matcher-actioner/docs/images/Create%20ActionRule.png)
