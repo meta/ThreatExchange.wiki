@@ -22,6 +22,7 @@ HMA can pull in data from Facebook's ThreatExchange API (if you are a member) an
 * [Manually submitting photos to HMA](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-Manually-Submitting-Photos-to-HMA)
 * [Programmatically submitting photos to HMA](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-Programmatically-Submitting-Photos-to-HMA)
 * [Uploading Datasets to HMA](Uploading-Your-Own-Datasets)
+* [How to Connect My s3 Bucket to HMA](How-to-Connect-your-s3-Bucket-to-HMA%3F)
 * [How to Notify My System when My Content Matches a Dataset?](https://github.com/facebook/ThreatExchange/wiki/Tutorial:-How-to-Notify-My-System-when-My-Content-Matches-a-Dataset)
 * [Granting access to more users](Granting-access-to-more-users)
 * [Disabling writebacks: How to not report matches to ThreatExchange](How-to-disable-writebacks-to-ThreatExchange)
