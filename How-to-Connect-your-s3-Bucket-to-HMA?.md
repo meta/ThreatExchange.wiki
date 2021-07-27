@@ -24,3 +24,5 @@ partner_image_buckets = [{
     }
 }]
 ```
+
+NOTE: To enable automatic Bucket Uploads you will have to give HMA permission to read objects (`s3:GetObject`) from the bucket. Terraform will attempt to grant HMA the necessary permissions when you run `terraform apply`. Current behavior is to grant `GetObject` permission to the entire bucket, even if a prefix is being used. This could eventually be restricted. Feel free to reach out to the HMA team for help with your specific use-case
