@@ -1,4 +1,5 @@
 ## Introduction
+![An diagram of HMA](https://user-images.githubusercontent.com/1654004/127725417-985c8ccf-bd8e-4174-9321-ba2e1d1bb597.png)
 
 HMA is an open-source, turn-key trust-and-safety system. You can setup HMA to scan through content your users have added and flag potential violations. You can configure rules in HMA to automatically take actions when these potential violations are flagged.
 
