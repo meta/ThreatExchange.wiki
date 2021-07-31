@@ -10,7 +10,7 @@ HMA can pull in data from Facebook's ThreatExchange API (if you are a member) an
 ### Concepts
 * [What does HMA do with your media?](What-does-HMA-do-with-your-media%3F)
 * [How does your media flow through the HMA?](How-does-your-media-flow-through-HMA%3F)
-* [How do I scan content on my platform with HMA?](How-do-i-scan-content-on-my-platform-with-HMA%3F)
+* [What are the Different Ways that I Can Use HMA?](How-do-i-scan-content-on-my-platform-with-HMA%3F)
 
 ### Pages
 [Matches](The-Matches-Page) | [Submit Content](Submit-Content) | [Content Details](Content-Details)
