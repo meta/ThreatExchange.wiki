@@ -47,7 +47,9 @@ If operating at high scale (greater than 1300 images/sec), the cost of transmitt
 Another usecase that looks similar to this is live video. Segments or key frames can be hashed by the same service that is handling transcoding, and those segments can be then run through HMA.
 
 **Usecase**: High volume or cost optimizing integration.
+
 **Where to call HMA APIs From**: Where new content is created, but after running it through an on-server copy of the hashing algorithm.
+
 **What is passed into HMA**: An ID that you can track this content later and the hash of the content.
 
 # Running On Historic Content: Retroaction 
@@ -69,16 +71,27 @@ Note: It's possible to instead call at the hasher instead of at the matcher as w
 In some cases, you may want to just ask whether a piece of content is known by HMA already. This might be for custom purposes, but one common one is to prevent content that matches a trusted dataset to ever be stored on the site. Image, text, and URLs can be hashed and queried reliably in realtime, though videos cannot. 
 
 **Usecase**: Blocking content before it's stored on your backend, deduping items in your review queue, and many more
+
 **Where to call HMA APIs From**: Where new content is created, but after running it through an on-server copy of the hashing algorithm.
+
 **What is passed into HMA**: The hash of the content
 
 # Locally Managed Datasets
 ![local content](https://user-images.githubusercontent.com/1654004/127726696-60394428-a244-4dac-9245-1c616227a8b7.png)
 
-**Not yet implemented: Planned 2021H2**
+**Not yet implemented, Planned 2021H2**
 
 HMA is primarily designed as a tool for collaborative integrity. However, as part of that it contains a robust content moderation system. There are some types of harm that it may not make sense to collaborate on, but that may benefit from content moderation. Many other integrations work just fine with only local data.
 
 **Usecase**: Content moderation without collaboration.
+
 **Where to call HMA APIs From**: Wherever you are doing your content review.
+
 **What is passed into HMA**: A URL or hash of the content, which dataset to add it to or remove it from.
+
+# Expanding to New Datasets
+![fetcher only](https://user-images.githubusercontent.com/1654004/127727012-6ebdaa0b-079a-4a1c-bcd5-9a987d010b37.png)
+
+**Not yet implemented, Planned 2021H2**
+
+Many different entities host datasets for trust and safety purposes. HMA was initially built for Facebook's ThreatExchange, but maybe you'd like to connect to NCMEC's industry hash database, or GIFCT's Media Hash Sharing database. These can be synced to HMA for your usage in any of the above usecases.
