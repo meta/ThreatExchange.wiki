@@ -55,6 +55,8 @@ Another usecase that looks similar to this is live video. Segments or key frames
 # Running On Historic Content: Retroaction 
 ![image](https://user-images.githubusercontent.com/1654004/127726639-d2cc52e7-d76c-4ad3-863a-0fd4f4e63bbf.png)
 
+Not fully implemented, Planned 2021H2
+
 Often running on only live content is not enough. Content may take some time to be flagged by users, or time to make it through your review queue, and if it's already gone viral on your site, you may need to replay recent uploads back to HMA. You may also want to consider running the entire content of the site through HMA at some frequency (i.e. 30d).
 
 Note: It's possible to instead call at the hasher instead of at the matcher as well, but throughput and cost will start to become a greater issue at the volume of "all the content on your platform". 
@@ -67,6 +69,8 @@ Note: It's possible to instead call at the hasher instead of at the matcher as w
 
 # Index Queries
 ![image](https://user-images.githubusercontent.com/1654004/127726607-4d655b2f-f329-434c-9fc2-0e91c0766a62.png)
+
+Not yet implemented, Planned 2021H2
 
 In some cases, you may want to just ask whether a piece of content is known by HMA already. This might be for custom purposes, but one common one is to prevent content that matches a trusted dataset to ever be stored on the site. Image, text, and URLs can be hashed and queried reliably in realtime, though videos cannot. 
 
