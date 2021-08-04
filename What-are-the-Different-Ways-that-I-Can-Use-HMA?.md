@@ -7,6 +7,8 @@ Note that these are not mutually exclusive. You may integrate with your HMA inst
 
 The fastest way to test the potential value from HMA is to use it as part of a collaborative integrity project where you can get pre-existing datasets, and then route a fraction of your content through it. Simply by tracking the number of matches, you can get an idea of the potential value.
 
+Testing about 100,000 images (in our load testing, about $10-100 of AWS runtime) would give you a good idea of the value of a dataset even on relatively rare events. You also have the option of using a script to sample content from your backend (see the "Retroaction" case below). 
+
 
 **Usecase**: Test out HMA, new dataset, hash type, or content type.
 
