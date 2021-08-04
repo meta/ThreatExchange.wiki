@@ -21,7 +21,6 @@ Parameters
     - url_to_image (URL to send a get request for image. Used if `submission_type` is `FROM_URL`)
 - `additional_fields` (list of strings)
     - Added to as metadata on the Content 
-    - If submitted via the UI they will be of the form ‘key:value’
 
 Response
 -------
