@@ -6,7 +6,7 @@ HMA is an open-source, turn-key trust-and-safety system. You can setup HMA to sc
 HMA can pull in data from Facebook's ThreatExchange API (if you are a member) and use that to flag content.
 
 ### First Steps
-[Overview](Overview) | [Installation](Installation) | [Glossary of Terms](Glossary)
+[Overview](Overview) | [Installation](Installation) | [Glossary of Terms](Glossary) | [Demo Video](https://youtu.be/xjkwlYGf7Cg)
 
 ### Concepts
 * [What does HMA do with your media?](What-does-HMA-do-with-your-media%3F)
