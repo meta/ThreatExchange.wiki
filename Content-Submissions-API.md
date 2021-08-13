@@ -25,7 +25,7 @@ The Submission API has 3(soon 4) endpoints
 - Notes:
     - Does not store a copy of the content. The hashing function requests the bytes and only records hash and metadata.
 
-## 2) Submitting a bytes of content directly 
+## 2) Submitting bytes of content directly 
 - Endpoint: 
   - `/submit/bytes/`
 - Parameters:
@@ -43,7 +43,7 @@ The Submission API has 3(soon 4) endpoints
 - Notes:
    - Request size limitation result in images greater than 3.5MB being likely to fail. 
 
-## 3) Submitting a via secondary  of content directly 
+## 3) Submitting via returned post url
 - Endpoint: 
   - `/submit/post_url/`
 - Parameters:
