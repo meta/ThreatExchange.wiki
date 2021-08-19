@@ -13,56 +13,20 @@ For these python examples...
     * or via the url `https://presigned-url-to-the-image.xyz/abc`
 
 * The Content is an image of type `jpeg`
-* `API_TOKEN` is an freshly authenticated AWS access token
+* `API_TOKEN` is an freshly authenticated access token.
 
 
-
-#### Example 1: `DIRECT_UPLOAD` - Encode the content and send it directly (works for small images)
-```python
-import requests
-import base64
-import json
-
-with open("/path/to/file", "rb") as file:
-
-    submit_payload = {
-        "submission_type": "DIRECT_UPLOAD",
-        "content_id": "unqiue_identifier_for_content_1",
-        "content_type": "PHOTO",
-        "content_bytes_url_or_file_type": str(
-            base64.b64encode(file.read()), "utf-8"
-        ),  # content bytes sent directly
-        "additional_fields": [
-            "source:programatic_upload_example1",
-            "optional_record:value1",
-        ],
-    }
-
-    payload_bytes = json.dumps(submit_payload).encode()
-
-    requests.post(
-        url="https://abcd1234.execute-api.us-east-1.amazonaws.com/submit/",
-        headers={
-            "Content-Type": "application/json",
-            "Authorization": API_TOKEN,
-        },
-        data=payload_bytes,
-    )
-```
-
-
-#### Example 2: `POST_URL_UPLOAD` - Submit in 2 phases. First request gets a url to send the content data (handles larger images)
+#### Example 1: UPLOAD - Submit in 2 phases. First request gets a url to send the content data (handles larger images)
 ```python
 import requests
 import json
 
 submit_payload = {
-    "submission_type": "POST_URL_UPLOAD",
-    "content_id": "unqiue_identifier_for_content_2",
-    "content_type": "PHOTO",
-    "content_bytes_url_or_file_type": "image/jpeg",  # file_type to allow system to build upload url
+    "content_id": "unqiue_identifier_for_content_1",
+    "content_type": "Photo",
+    "file_type": "image/jpeg",  # file_type to allow system to build upload url
     "additional_fields": [
-        "source:programatic_upload_example2",
+        "source:programatic_upload_example1",
         "optional_record:value2",
     ],
 }
@@ -70,7 +34,7 @@ submit_payload = {
 payload_bytes = json.dumps(submit_payload).encode()
 
 response_json = requests.post(
-    url="https://abcd1234.execute-api.us-east-1.amazonaws.com/submit/",
+    url="https://abcd1234.execute-api.us-east-1.amazonaws.com/submit/put-url/",
     headers={
         "Content-Type": "application/json",
         "Authorization": API_TOKEN,
@@ -87,26 +51,25 @@ with open("/path/to/file", "rb") as file:
 ```
 
 
-#### Example 3: `FROM_URL` -  provide a url to the image had have the system send a get request
+#### Example 2: from a URL -  provide a url to the image had have the system send a get request
 ```python
 import requests
 import json
 
 submit_payload = {
-    "submission_type": "FROM_URL",
-    "content_id": "unqiue_identifier_for_content_3",
-    "content_type": "PHOTO",
-    "content_bytes_url_or_file_type": "https://presigned-url-to-the-image.xyz/abc",  # url to image
+    "content_id": "unqiue_identifier_for_content_2",
+    "content_type": "Photo",
+    "content_url": "https://presigned-url-to-the-image.xyz/abc",  # url to image
     "additional_fields": [
-        "source:programatic_upload_example3",
-        "optional_record:value3",
+        "source:programatic_upload_example2",
+        "optional_record:value2",
     ],
 }
 
 payload_bytes = json.dumps(submit_payload).encode()
 
 requests.post(
-    url="https://abcd1234.execute-api.us-east-1.amazonaws.com/submit/",
+    url="https://abcd1234.execute-api.us-east-1.amazonaws.com/submit/url/",
     headers={
         "Content-Type": "application/json",
         "Authorization": API_TOKEN,
@@ -114,7 +77,6 @@ requests.post(
     data=payload_bytes,
 )
 ```
-
 
 This code snippets could be used in part of a content pipeline to submits images to HMA.
 
