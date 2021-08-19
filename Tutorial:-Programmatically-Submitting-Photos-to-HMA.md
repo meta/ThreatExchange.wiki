@@ -4,7 +4,7 @@ To walk through this tutorial you need to have [successfully deployed HMA](Insta
 
 Examples
 -----------
-Content is submitted to the system via a POST HTTP request. The following are code example in python that submit an image to the system in all three currently supported ways:
+Content is submitted to the system via a POST HTTP request. The following are code example in python that submit an image to the system:
 
 For these python examples...
 
