@@ -15,7 +15,7 @@ As of now, only Photo PDQ image similarity is supported. PDQ is a "copy detectio
 * 🚧 In development or planned 2021
 * 📋 Planned / Long Term
 
-| Content Type | Signal Types |  |
+| Content Type | Matching Capability |  |
 | --- | --- | --- |
 | Photos  | ✅ PDQ  | 📋 PDQ+OCR
 | Videos | 🚧 MD5 | 📋 TMK+PDQF
