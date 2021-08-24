@@ -1,7 +1,7 @@
 ## Introduction
 ![An diagram of HMA](https://user-images.githubusercontent.com/1654004/130529518-caaca375-9d06-4003-a2b9-7dbd35b663a6.png)
 
-Hasher-Matcher-Actioner HMA is an open-source, turn-key trust-and-safety system. You can setup HMA to scan through content on your platform and flag potential violations. You can configure rules in HMA to automatically take actions (such as enqueue to a review system) when these potential violations are flagged.
+Hasher-Matcher-Actioner (HMA) is an open-source, turnkey trust and safety tool. You can submit content to your own instance of HMA to scan through content on your platform and flag potential community standards violations. You can configure rules in HMA to automatically take actions (such as enqueue to a review system) when these potential violations are flagged.
 
 HMA can pull in data from Facebook's [ThreatExchange](https://developers.facebook.com/docs/threat-exchange/) API (if you are a member) and use that to flag content.
 
@@ -19,19 +19,21 @@ As of now, only Photo PDQ image similarity is supported. PDQ is a "copy detectio
 | --- | --- | --- |
 | Photos  | ✅ PDQ  | 📋 PDQ+OCR
 | Videos | 🚧 MD5 | 📋 TMK+PDQF
-| Text | 📋 Hamming | 📋 TBD Similarity Hash
+| Text | 📋 Hamming | 📋 TBD Hashing Algorithm
 | URL | TBD
 
 ### Where is the data hosted?
 You run your own instance of HMA and have control of the contents you evaluate. You end up having to pay the hosting costs as a result. If someone else runs an instance and says you can call it, then they host the data.
 
+HMA can download matching signals from APIs hosted by someone else.
+
 #### How does HMA use external APIs?
 If you configure it to, HMA will connect to external APIs (like ThreatExchange) to get signals and hashes to compare against. 
 
-HMA does not share any data that you do not explicitly share by configuring it to do so. No metrics, no telemetry, etc. You can configure it to give feedback on signals that others have hosted (SEEN, true/false positive reporting), but it won't do so if you don't.
+HMA does not share any data that you do not explicitly share by configuring it to do so. No metrics, no telemetry, etc. You can configure it to give feedback on signals that others have hosted (SEEN, true/false positive reporting), but it won't do so if you don't configure it to.
 
 #### Can I use HMA without connecting to external APIs?
-Right now HMA can only match against collections of signals stored in [ThreatExchange](https://developers.facebook.com/docs/threat-exchange/), but you can use ThreatExchange's privacy controls to only share those signals with yourself. That's not a great solution, and we are aiming to provide local-only support.
+Right now HMA can only match against collections of signals stored in [ThreatExchange](https://developers.facebook.com/docs/threat-exchange/), but you can use ThreatExchange's privacy controls to only share those signals with yourself. This isn't quite ideal if you want to keep everything inside of your platform, and we are aiming to provide local-only support eventually.
 
 ### How long does it take to start using HMA?
 You can get a test deployment up in roughly an hour, especially if you are already familiar with tools such as Terraform. 
@@ -54,6 +56,6 @@ HMA is built off AWS lambda. If it's getting no traffic, it's almost-but-not-qui
 As of last benchmarking in March 2021, the cost for 1MB images was 1 cent per 1000 images. Computing hashes in your own infrastructure can reduce the cost, as hashing is the most expensive component. 
 
 ### I already have some integrity tools, and don't need all the bells and whistles.
-You can just skip to only using subsets of it. Check out [[What are the Different Ways that I Can Use HMA?]]
+You can just skip to only using subsets of HMA. Check out [[What are the Different Ways that I Can Use HMA?]]
 
 If AWS itself is a dealbreaker, you can try adapting the code to work with other clouds, or just use the underlying libraries, which live [in this same repo](https://github.com/facebook/ThreatExchange/tree/master/python-threatexchange).
