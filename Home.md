@@ -55,7 +55,7 @@ HMA is built off AWS lambda. If it's getting no traffic, it's almost-but-not-qui
 
 As of last benchmarking in March 2021, the cost for 1MB images was 1 cent per 1000 images. Computing hashes in your own infrastructure can reduce the cost, as hashing is the most expensive component. 
 
-### I already have some integrity tools, and don't need all the bells and whistles.
-You can just skip to only using subsets of HMA. Check out [[What are the Different Ways that I Can Use HMA?]]
+### I already have some content moderation tools, and don't need all the bells and whistles.
+You can only use the subsets of HMA that make sense for your platform. Check out [[What are the Different Ways that I Can Use HMA?]]
 
 If AWS itself is a dealbreaker, you can try adapting the code to work with other clouds, or just use the underlying libraries, which live [in this same repo](https://github.com/facebook/ThreatExchange/tree/master/python-threatexchange).
