@@ -23,7 +23,7 @@ import json
 
 submit_payload = {
     "content_id": "unqiue_identifier_for_content_1",
-    "content_type": "Photo",
+    "content_type": "photo",
     "file_type": "image/jpeg",  # file_type to allow system to build upload url
     "additional_fields": [
         "source:programatic_upload_example1",
@@ -58,7 +58,7 @@ import json
 
 submit_payload = {
     "content_id": "unqiue_identifier_for_content_2",
-    "content_type": "Photo",
+    "content_type": "photo",
     "content_url": "https://presigned-url-to-the-image.xyz/abc",  # url to image
     "additional_fields": [
         "source:programatic_upload_example2",
