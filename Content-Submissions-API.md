@@ -14,7 +14,7 @@ The Submission API has 3(soon 4) endpoints
   - `content_id` (string)
     - your platform's id for this content
   - `content_type` (string, one of):
-    - `PHOTO` 
+    - `"photo"` 
   - `content_url`
     URL to send a get request for content media
 - `additional_fields` (list of strings)
