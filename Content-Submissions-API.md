@@ -55,7 +55,7 @@ All submission endpoints have 4 common fields/parameters (two always required an
   - `/submit/hash/`
 - Endpoint specific parameters:
   - `signal_value` (string)
-    - Hash of  to as metadata on the Content
+    - Hash of the content corresponding to `content_id`
   - `signal_type` (string, one of):
     - `pdq`
     - `video_md5`
