@@ -17,8 +17,7 @@ You must then provide a unique ID for the Content. This unique identifier is use
         - Best practice is submitting the same unique identifier used in the system submitting content to your deployed HMA. 
 
 Along with a unique ID, you can also submit additional fields that will be recorded along with the Content and propagated through out HMA and to [Actions](Glossary#actioner) on the other end. On submission:
-- The form takes each entry from the `key` and `value`
-- Concatenates them with a `:` delimiter
+- The form takes each entry as a string
 - Appends them to a record for that Content id
 
 On Submit
