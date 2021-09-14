@@ -100,7 +100,7 @@ The payload of the response depends endpoint:
 ```json
 {
   "content_id": "12345",
-  "submit_successful": True
+  "submit_successful": 'true'
 }
 ```
 
