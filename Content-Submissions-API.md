@@ -32,7 +32,7 @@ The Submission API has 3(soon 4) endpoints
   - `content_id` (string)
     - your platform's id for this content
   - `content_type` (string, one of):
-    - `PHOTO` 
+    - `"photo"` 
   - `content_bytes`
     - bytes (64bit encode) for of an image which is decoded and copied to s3
   - `additional_fields` (list of strings)
@@ -50,7 +50,7 @@ The Submission API has 3(soon 4) endpoints
   - `content_id` (string)
     - your platform's id for this content
   - `content_type` (string, one of):
-    - `PHOTO` 
+    - `"photo"` 
   - `file_type`
     - type of file the client wishes to upload directly to s3. Used to create and return signed url
   - `additional_fields` (list of strings)
