@@ -6,7 +6,9 @@ Request format:
 Current supported signal types: `pdq` & `video_md5`
 
 Response:
-`200`
+`200` 
+
+match found:
 
 ```sh
 {
@@ -22,6 +24,13 @@ Response:
         },
         ...
     ]
+}
+```
+no match found:
+
+```sh
+{
+    "matches": []
 }
 ```
 
