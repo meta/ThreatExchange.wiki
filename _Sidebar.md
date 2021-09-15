@@ -30,6 +30,7 @@
 
 ### Reference
 * [Content Submissions API](Content-Submissions-API)
+* [Matches for Hash API](Matches-for-Hash-API-(directly-querying-system-indexes))
 * [DynamoDB Schema Design](DynamoDB-Design)
 * [Action Rule Evaluation](Action-Rule-Evaluation)
 * [Webhooks](Webhooks-Reference)
