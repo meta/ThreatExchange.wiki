@@ -19,7 +19,7 @@ As of now, only Photo PDQ image similarity is supported. PDQ is a "copy detectio
 | --- | --- | --- |
 | Photos  | ✅ PDQ  | 📋 PDQ+OCR
 | Videos | 🚧 MD5 | 📋 TMK+PDQF
-| Text | 📋 Hamming | 📋 TBD Hashing Algorithm
+| Text | 📋 Hamming | 📋 TLSH
 | URL | TBD
 
 ### Where is the data hosted?
