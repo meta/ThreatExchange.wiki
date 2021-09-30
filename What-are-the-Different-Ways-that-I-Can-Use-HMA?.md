@@ -83,7 +83,7 @@ In some cases, you may want to just ask whether a piece of content is known by H
 **What is passed into HMA**: The hash of the content
 
 # Locally Managed Datasets
-![local content](https://user-images.githubusercontent.com/1654004/127726696-60394428-a244-4dac-9245-1c616227a8b7.png)
+![local content](https://user-images.githubusercontent.com/1654004/135461972-b5dbdf24-178f-42ab-8239-3b2fbaa327d9.png)
 
 **Not yet implemented, Planned 2021H2**
 
