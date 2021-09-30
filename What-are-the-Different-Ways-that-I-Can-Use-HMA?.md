@@ -3,7 +3,7 @@ You have many options for integrating with HMA to scan content on your platform.
 Note that these are not mutually exclusive. You may integrate with your HMA instance in multiple ways depending on the needs of your platform.
 
 # Simplest Test Integration
-![test integration](https://user-images.githubusercontent.com/1654004/127727056-02a4ee63-e7ba-4da3-a39d-31f649a9a426.png)
+![test integration](https://user-images.githubusercontent.com/1654004/135461547-08e3c9f0-2701-4f7f-98a6-4a3882781435.png)
 
 The fastest way to test the potential value from HMA is to use it as part of a collaborative integrity project where you can get pre-existing datasets, and then route a fraction of your content through it. Simply by tracking the number of matches, you can get an idea of the potential value.
 
@@ -42,7 +42,7 @@ As a special case, if your media backend is Amazon S3, there's a simpler integra
 
 # Highest Throughput End-to-End Integration - You Do the Hashing
 
-![Graphic showing hashing and webserver skipping the hasher component](https://user-images.githubusercontent.com/1654004/127726668-a9e9bd38-ba61-445c-aa91-abbe38fe9117.png)
+![Graphic showing hashing and webserver skipping the hasher component](https://user-images.githubusercontent.com/1654004/135461033-ea328131-3c5a-4798-8626-cd85f5554c35.png)
 
 If operating at high scale (greater than 1300 images/sec), the cost of transmitting the original media to HMA will start to become a bottleneck. To solve this, if you do the hashing of the image at the point of upload (often a webserver), you can call into HMA at the matcher component instead, which will unlock 4000 images/sec or greater throughput, but also may save you cash. The downside is that this increases the cost of trying out new hashing algorithms, but you can always sample and fall back to the Simple End-to-End integration.
 
@@ -55,7 +55,7 @@ Another usecase that looks similar to this is live video. Segments or key frames
 **What is passed into HMA**: An ID that you can track this content later and the hash of the content.
 
 # Running On Historic Content: Retroaction 
-![image](https://user-images.githubusercontent.com/1654004/127726639-d2cc52e7-d76c-4ad3-863a-0fd4f4e63bbf.png)
+![image](https://user-images.githubusercontent.com/1654004/135461059-dba6a5e9-95d7-4f93-98f7-ddd2402e8d23.png)
 
 Not fully implemented, Planned 2021H2
 
@@ -70,7 +70,7 @@ Note: It's possible to instead call at the hasher instead of at the matcher as w
 **What is passed into HMA**: An ID that you can track this content later and the hash of the content.
 
 # Index Queries
-![image](https://user-images.githubusercontent.com/1654004/127726607-4d655b2f-f329-434c-9fc2-0e91c0766a62.png)
+![image](https://user-images.githubusercontent.com/1654004/135461094-beb7a6fa-1ccc-47b5-b67f-332637b99dc4.png)
 
 Not yet implemented, Planned 2021H2
 
