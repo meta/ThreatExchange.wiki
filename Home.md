@@ -11,7 +11,7 @@ At it's core, HMA provides "similarity detection" or "copy detection", which all
 Where HMA might shine is integrating with collaborative trust & safety solutions, such as [ThreatExchange](https://developers.facebook.com/docs/threat-exchange/).
 
 #### What kinds of capabilities does HMA have?
-As of now, only Photo PDQ image similarity is supported. PDQ is a "copy detection" algorithm. It can help find copies or images that a human would say are the same. It can't find new content like machine learning can. Over time, HMA may gain more functionality.
+Over time, HMA may gain more functionality. Additionally, HMA was designed to play nicely with other systems, and so missing functionality can be added by interfacing with other solutions. 
 
 * ✅ Ready
 * 🚧 In development or planned 2022
@@ -22,7 +22,7 @@ As of now, only Photo PDQ image similarity is supported. PDQ is a "copy detectio
 | Photos  | ✅ PDQ  | 📋 PDQ+OCR
 | Videos | ✅ MD5 | 📋 TMK+PDQF
 | Text | 📋 Hamming | 📋 TLSH
-| URL | 📋 Exact math | 📋 MD5
+| URL | 📋 Exact match | 📋 MD5
 
 ### Where is the data hosted?
 You run your own instance of HMA and have control of the contents you evaluate. You end up having to pay the hosting costs as a result. If someone else runs an instance and says you can call it, then they host the data.
