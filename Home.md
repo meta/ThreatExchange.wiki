@@ -6,21 +6,23 @@ Hasher-Matcher-Actioner (HMA) is an open-source, turnkey trust and safety tool. 
 HMA can pull in data from Facebook's [ThreatExchange](https://developers.facebook.com/docs/threat-exchange/) API (if you are a member) and use that to flag content.
 
 ### Why would I want HMA?
-To scan you platform for content that might violate your terms of service based on a known list of violating content, or you already are participating in [ThreatExchange](https://developers.facebook.com/docs/threat-exchange/) and don't want to invest in writing integrations from scratch.
+HMA can be either a tool in your existing content moderation strategy, or the starting point of a wider moderation ecosystem on your platform.
+At it's core, HMA provides "similarity detection" or "copy detection", which allows detecting perceptually same or similar content that you (or someone else) has already seen. If the specific algorithms that HMA comes with only meet some of your needs, there are interfaces to plug into other solutions (including solutions that aren't just copy-detection, and can handle never-before-seen content), or to only use the subset of functionality you need.
+Where HMA might shine is integrating with collaborative trust & safety solutions, such as [ThreatExchange](https://developers.facebook.com/docs/threat-exchange/).
 
 #### What kinds of capabilities does HMA have?
 As of now, only Photo PDQ image similarity is supported. PDQ is a "copy detection" algorithm. It can help find copies or images that a human would say are the same. It can't find new content like machine learning can. Over time, HMA may gain more functionality.
 
 * ✅ Ready
-* 🚧 In development or planned 2021
+* 🚧 In development or planned 2022
 * 📋 Planned / Long Term
 
 | Content Type | Matching Capability |  |
 | --- | --- | --- |
 | Photos  | ✅ PDQ  | 📋 PDQ+OCR
-| Videos | 🚧 MD5 | 📋 TMK+PDQF
+| Videos | ✅ MD5 | 📋 TMK+PDQF
 | Text | 📋 Hamming | 📋 TLSH
-| URL | TBD
+| URL | 📋 Exact math | 📋 MD5
 
 ### Where is the data hosted?
 You run your own instance of HMA and have control of the contents you evaluate. You end up having to pay the hosting costs as a result. If someone else runs an instance and says you can call it, then they host the data.
