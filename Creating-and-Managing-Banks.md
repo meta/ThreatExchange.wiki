@@ -19,7 +19,7 @@ In the form:
 a. add a bank name. Bank names are required to be unique. 
 b. add a description. This helps others in your team understand what this bank does.
 c. turn matching on or keep it off. If matching is kept off, matches against this bank's members will not be reported. You can always turn this on later.
-d. optionally, add tags. These tags help the [actions](/The-Action-Rules-Page) determine whether to report a match or not. We recommend using the bank's category, or the reason why the members are violating your policies as tags. Eg. 'puppies' is a great tag if images of puppies are not allowed on your site.
+d. optionally, add tags. These tags help the [[actions|The-Action-Rules-Page]] determine whether to report a match or not. We recommend using the bank's category, or the reason why the members are violating your policies as tags. Eg. 'puppies' is a great tag if images of puppies are not allowed on your site.
 
 ## Adding Bank Members
 
@@ -35,7 +35,7 @@ Note: HMA will only match if the bank's 'Active' toggle is set to true. However,
 
 ## Configuring an action rule for banks
 
-Check out how to create action rules [here](/The-Action-Rules-Page). For bank matches, the conditions look as such:
+Check out how to create action rules [[The-Action-Rules-Page]]. For bank matches, the conditions look as such:
 
 | Condition Name | Condition Value  |
 |-----------------|------|
@@ -44,4 +44,4 @@ Check out how to create action rules [here](/The-Action-Rules-Page). For bank ma
 | `Matched Signal ID` | `<bank_member's id>` ⬅️ Get this from by clicking on 'View Member` on any Video or Photo Member |
 | Using tags | We're working on it |
 
-Any action rule configured using the source, bank_id or bank_member_id can be used along with a specific action. You can define actions as shown [here] and then use an action to notify when submissions from your site match bank members.
+Any action rule configured using the source, bank_id or bank_member_id can be used along with a specific action. You can define actions as shown in [[The-Action-Page]] and then use an action to notify when submissions from your site match bank members.
