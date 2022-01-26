@@ -42,7 +42,7 @@ Check out how to create action rules [here](/The-Action-Rules-Page). For bank ma
 | Condition Name | Condition Value  |
 |-----------------|------|
 | `Dataset Source` | `bnk`|
-| `Dataset ID` | `
-<TBD>
+| `Dataset ID` | `<bank_id>` ⬅️ Get this from the Bank's details page. | 
+| `Matched Signal ID` | `<bank_member's id>` ⬅️ Get this from by clicking on 'View Member` on any Video or Photo Member |
 
 
