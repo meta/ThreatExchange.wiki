@@ -11,7 +11,7 @@ To scan your submissions for copies of photos or videos, you use the Banks featu
 
 Once you upload a photo or a video, all future submissions to HMA are scanned for copies. Copies, if found, can be reported to your APIs.
 
-![https://github.com/facebook/ThreatExchange/blob/main/hasher-matcher-actioner/docs/images/HMA-Banks-illustration.png?raw=true]
+![](https://github.com/facebook/ThreatExchange/blob/main/hasher-matcher-actioner/docs/images/HMA-Banks-illustration.png?raw=true)
 
 ## Creating a bank
 
