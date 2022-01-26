@@ -1,5 +1,3 @@
-This article is a work in progress.
----
 
 In this article, you'll learn.
 1. What are banks?
