@@ -1,7 +1,7 @@
 
 In this article, you'll learn.
 1. What are banks?
-2. How you can use banks to scan my platform for copies of media.
+2. How you can use banks to scan your platform for copies of media.
 
 ---
 
