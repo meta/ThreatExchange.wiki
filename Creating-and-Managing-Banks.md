@@ -42,6 +42,6 @@ Check out how to create action rules [[The-Action-Rules-Page]]. For bank matches
 | `Dataset Source` | `bnk`|
 | `Dataset ID` | `<bank_id>` ⬅️ Get this from the Bank's details page. | 
 | `Matched Signal ID` | `<bank_member's id>` ⬅️ Get this from by clicking on 'View Member` on any Video or Photo Member |
-| Using tags | We're working on it |
+| `Matched Signal` | tags attached to banks and bank members will come here. Use one 'Matched Signal' row per tag.  |
 
 Any action rule configured using the source, bank_id or bank_member_id can be used along with a specific action. You can define actions as shown in [[The-Action-Page]] and then use an action to notify when submissions from your site match bank members.
