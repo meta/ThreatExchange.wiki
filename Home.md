@@ -17,12 +17,12 @@ Over time, HMA may gain more functionality. Additionally, HMA was designed to pl
 * 🚧 In development or planned 2022
 * 📋 Planned / Long Term
 
-| Content Type | Matching Capability |  |
-| --- | --- | --- |
-| Photos  | ✅ PDQ  | 📋 PDQ+OCR
-| Videos | ✅ MD5 | 📋 TMK+PDQF
-| Text | 📋 Hamming | 📋 TLSH
-| URL | 📋 Exact match | 📋 MD5
+| Content Type | Matching Capability |  | | 
+| --- | --- | --- | --- | 
+| Photos  | ✅ PDQ  | 📋 PDQ+OCR | 
+| Videos | ✅ MD5 | 📋 TMK+PDQF | 📋 vPDQ
+| Text | 📋 Hamming | 📋 TLSH | 
+| URL | 📋 Exact match | 📋 MD5 | 
 
 ### Where is the data hosted?
 You run your own instance of HMA and have control of the contents you evaluate. You end up having to pay the hosting costs as a result. If someone else runs an instance and says you can call it, then they host the data.
