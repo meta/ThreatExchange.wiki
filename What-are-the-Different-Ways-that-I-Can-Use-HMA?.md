@@ -57,8 +57,6 @@ Another usecase that looks similar to this is live video. Segments or key frames
 # Running On Historic Content: Retroaction 
 ![image](https://user-images.githubusercontent.com/1654004/135461059-dba6a5e9-95d7-4f93-98f7-ddd2402e8d23.png)
 
-Not fully implemented, Planned 2021H2
-
 Often running on only live content is not enough. Content may take some time to be flagged by users, or time to make it through your review queue, and if it's already gone viral on your site, you may need to replay recent uploads back to HMA. You may also want to consider running the entire content of the site through HMA at some frequency (i.e. 30d).
 
 Note: It's possible to instead call at the hasher instead of at the matcher as well, but throughput and cost will start to become a greater issue at the volume of "all the content on your platform". 
@@ -72,8 +70,6 @@ Note: It's possible to instead call at the hasher instead of at the matcher as w
 # Index Queries
 ![image](https://user-images.githubusercontent.com/1654004/135461094-beb7a6fa-1ccc-47b5-b67f-332637b99dc4.png)
 
-Not yet implemented, Planned 2021H2
-
 In some cases, you may want to just ask whether a piece of content is known by HMA already. This might be for custom purposes, but one common one is to prevent content that matches a trusted dataset to ever be stored on the site. Image, text, and URLs can be hashed and queried reliably in realtime, though videos cannot. 
 
 **Usecase**: Blocking content before it's stored on your backend, deduping items in your review queue, and many more
@@ -85,8 +81,6 @@ In some cases, you may want to just ask whether a piece of content is known by H
 # Locally Managed Datasets
 ![local content](https://user-images.githubusercontent.com/1654004/135461972-b5dbdf24-178f-42ab-8239-3b2fbaa327d9.png)
 
-**Not yet implemented, Planned 2021H2**
-
 HMA is primarily designed as a tool for collaborative integrity. However, as part of that it contains a robust content moderation system. There are some types of harm that it may not make sense to collaborate on, but that may benefit from content moderation. Many other integrations work just fine with only local data.
 
 **Usecase**: Content moderation without collaboration.
@@ -97,7 +91,5 @@ HMA is primarily designed as a tool for collaborative integrity. However, as par
 
 # Expanding to New Datasets
 ![fetcher only](https://user-images.githubusercontent.com/1654004/127727012-6ebdaa0b-079a-4a1c-bcd5-9a987d010b37.png)
-
-**Not yet implemented, Planned 2021H2**
 
 Many different entities host datasets for trust and safety purposes. HMA was initially built for Facebook's ThreatExchange, but maybe you'd like to connect to NCMEC's industry hash database, or GIFCT's Media Hash Sharing database. These can be synced to HMA for your usage in any of the above usecases.
