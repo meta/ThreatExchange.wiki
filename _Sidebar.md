@@ -24,6 +24,7 @@
 * [Disabling writebacks: How to not report matches to ThreatExchange](How-to-disable-writebacks-to-ThreatExchange)
 * [Reporting matches as False Positive or True Positive to ThreatExchange](Reporting-Opinions)
 * [STOP or PAUSE the system](How-to-STOP-HMA)
+* [User Authentication, Managing Users](User-Authentication)
 
 ### Advanced Tutorials - COMING SOON
 * [Viewing logs of various components of the system]
