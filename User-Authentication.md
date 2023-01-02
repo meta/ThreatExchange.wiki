@@ -37,9 +37,23 @@ webapp_and_api_shared_user_pool_id = "us-east-1_86XXXXXXf"
 
 Note the extra `use_shared_user_pool` directive. That's it. Once you run terraform apply in the main terraform directory (`hasher-matcher-actioner/terraform`, it will now use the durable shared user pool. You can share the pool outputs with others in your team, or check it in to your configuration management system such that it is re-used across all HMA instances.
 
+# Finding your user pool on the Cognito UI
+
+Open the AWS Console. Use the search bar at the top to find Cognito. In the Cognito page, find "User pools" on the left sidebar. From the terraform output, you should know the user_pool_id. This will be something like "us-east-1_86XXXXXXf". In the list on the user pools page, find that pool and click its name.
+
 # Adding a user via Cognito UI
 
+In the users tab on the user pool page, click 'Create user'.
+
+<img width="1405" alt="Screen Shot 2023-01-02 at 12 49 10" src="https://user-images.githubusercontent.com/217056/210277073-a6680925-98c3-4753-8355-d40fec2ae7a9.png">
+
+Use the form to create a new user. Typically, AWS will send an email and ask the user to change their password.
+
 # Removing a user via Cognito UI
+
+In the users tab on the user pool page, find the user you are removing, click the checkbox to their left and click the 'Delete user' button.
+
+<img width="1414" alt="Screen Shot 2023-01-02 at 12 53 20" src="https://user-images.githubusercontent.com/217056/210277380-2bd74b44-023d-4e8f-a89d-e27817fa1183.png">
 
 # Managing users via Cognito API
 
