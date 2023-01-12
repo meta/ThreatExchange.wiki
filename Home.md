@@ -35,7 +35,7 @@ If you configure it to, HMA will connect to external APIs (like ThreatExchange) 
 HMA does not share any data that you do not explicitly share by configuring it to do so. No metrics, no telemetry, etc. You can configure it to give feedback on signals that others have hosted (SEEN, true/false positive reporting), but it won't do so if you don't configure it to.
 
 #### Can I use HMA without connecting to external APIs?
-Right now HMA can only match against collections of signals stored in [ThreatExchange](https://developers.facebook.com/docs/threat-exchange/), but you can use ThreatExchange's privacy controls to only share those signals with yourself. This isn't quite ideal if you want to keep everything inside of your platform, and we are aiming to provide local-only support eventually.
+Yes, you can create your own collections of content and match against them without sending data outside of your platform.
 
 ### How long does it take to start using HMA?
 You can get a test deployment up in roughly an hour, especially if you are already familiar with tools such as Terraform. 
