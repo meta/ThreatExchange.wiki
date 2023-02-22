@@ -3,7 +3,9 @@
 
 Hasher-Matcher-Actioner (HMA) is an open-source, turnkey trust and safety tool. You can submit content to your own instance of HMA to scan through content on your platform and flag potential community standards violations. You can configure rules in HMA to automatically take actions (such as enqueue to a review system) when these potential violations are flagged.
 
-HMA can pull in data from Facebook's [ThreatExchange](https://developers.facebook.com/docs/threat-exchange/) API (if you are a member) and use that to flag content.
+HMA can pull in lists of hashes from a variety of APIs, or make it simple to contribute hashes.
+
+See also: [Meta's newsroom post about HMA](https://about.fb.com/news/2022/12/meta-launches-new-content-moderation-tool/)
 
 ### Why would I want HMA?
 HMA can be either a tool in your existing content moderation strategy, or the starting point of a wider moderation ecosystem on your platform.
