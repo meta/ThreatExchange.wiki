@@ -26,10 +26,6 @@
 * [STOP or PAUSE the system](How-to-STOP-HMA)
 * [User Authentication, Managing Users](User-Authentication)
 
-### Advanced Tutorials - COMING SOON
-* [Viewing logs of various components of the system]
-* [Installing HMA within a VPC]
-
 ### Reference
 * [Content Submissions API](Content-Submissions-API)
 * [Matches for Hash API](Matches-for-Hash-API-(directly-querying-system-indexes))
